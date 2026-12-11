@@ -1,0 +1,21 @@
+product_id,product_name,category,price,cost
+1,Everyday T-Shirt,Clothing,25,8
+2,Classic Hoodie,Clothing,59,22
+3,Slim Jeans,Clothing,69,27
+4,Running Sneakers,Footwear,89,38
+5,Leather Belt,Accessories,35,11
+6,Canvas Tote,Accessories,19,5
+7,Wireless Earbuds,Electronics,79,36
+8,Smart Watch,Electronics,149,78
+9,Water Bottle,Lifestyle,22,7
+10,Yoga Mat,Lifestyle,39,14
+11,Winter Coat,Clothing,129,61
+12,Linen Shirt,Clothing,49,18
+13,Travel Backpack,Accessories,75,31
+14,Desk Lamp,Home,45,19
+15,Coffee Maker,Home,99,48
+16,Socks 3-Pack,Clothing,15,4
+17,Phone Case,Electronics,18,5
+18,Sunglasses,Accessories,55,17
+19,Running Shorts,Clothing,32,12
+20,Bluetooth Speaker,Electronics,65,29

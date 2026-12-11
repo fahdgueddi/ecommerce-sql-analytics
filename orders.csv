@@ -1,0 +1,1451 @@
+order_id,customer_id,session_id,order_date,order_status,payment_method
+1,305,6,2025-01-09 12:35:00,delivered,PayPal
+2,1029,8,2024-01-11 21:55:00,delivered,PayPal
+3,962,13,2025-04-10 01:22:00,processing,Apple Pay
+4,160,16,2025-06-13 09:17:00,delivered,Apple Pay
+5,576,19,2024-08-04 04:36:00,refunded,PayPal
+6,987,21,2025-11-22 16:59:00,shipped,Klarna
+7,842,22,2024-01-23 07:03:00,shipped,Credit Card
+8,271,30,2024-04-21 00:18:00,delivered,PayPal
+9,267,33,2025-09-09 18:50:00,delivered,Klarna
+10,172,37,2024-10-17 19:58:00,delivered,Apple Pay
+11,1065,39,2024-01-08 12:45:00,delivered,PayPal
+12,838,40,2025-01-05 03:31:00,shipped,Klarna
+13,536,41,2025-07-02 14:27:00,delivered,PayPal
+14,107,47,2024-06-13 12:57:00,delivered,Credit Card
+15,298,48,2025-04-27 20:56:00,processing,Apple Pay
+16,118,51,2024-06-28 21:02:00,delivered,Klarna
+17,810,55,2025-02-19 19:08:00,delivered,Klarna
+18,696,62,2025-04-14 22:11:00,delivered,PayPal
+19,416,70,2024-09-12 20:35:00,delivered,Apple Pay
+20,867,75,2025-05-04 17:58:00,cancelled,Klarna
+21,358,76,2025-04-13 03:49:00,cancelled,Klarna
+22,369,81,2025-08-08 05:48:00,shipped,Klarna
+23,1059,84,2025-07-01 00:13:00,delivered,Credit Card
+24,649,94,2025-10-30 11:11:00,delivered,Klarna
+25,712,106,2025-05-08 17:19:00,delivered,Klarna
+26,750,107,2025-02-26 09:25:00,delivered,PayPal
+27,1008,109,2025-05-03 10:23:00,delivered,Apple Pay
+28,928,115,2024-10-05 23:37:00,delivered,Apple Pay
+29,312,116,2024-02-20 17:34:00,delivered,PayPal
+30,552,117,2024-05-08 23:03:00,shipped,Apple Pay
+31,309,118,2024-01-16 15:39:00,cancelled,Klarna
+32,739,126,2024-02-23 21:56:00,delivered,PayPal
+33,663,135,2025-04-24 09:01:00,delivered,Credit Card
+34,540,137,2025-07-08 12:41:00,delivered,Apple Pay
+35,995,143,2024-07-15 03:20:00,processing,Credit Card
+36,453,145,2025-09-12 22:46:00,delivered,Credit Card
+37,1078,150,2025-11-03 08:11:00,delivered,PayPal
+38,521,157,2025-01-03 15:39:00,shipped,Credit Card
+39,782,166,2024-03-21 03:23:00,delivered,Credit Card
+40,890,167,2025-03-02 05:08:00,delivered,Credit Card
+41,268,174,2024-05-18 15:55:00,delivered,Apple Pay
+42,1171,175,2024-07-19 18:59:00,delivered,Apple Pay
+43,347,179,2024-12-24 20:12:00,delivered,PayPal
+44,793,195,2024-01-31 18:11:00,cancelled,Apple Pay
+45,805,196,2025-11-03 05:26:00,delivered,Credit Card
+46,466,197,2025-03-03 08:15:00,delivered,Klarna
+47,243,202,2024-07-07 10:59:00,delivered,PayPal
+48,419,210,2024-03-08 06:34:00,processing,Klarna
+49,830,212,2024-02-12 20:00:00,processing,Apple Pay
+50,794,216,2025-06-12 20:29:00,delivered,Apple Pay
+51,914,228,2024-10-22 21:24:00,delivered,Credit Card
+52,1022,230,2025-07-10 01:01:00,delivered,Klarna
+53,876,239,2025-07-17 03:02:00,delivered,Apple Pay
+54,589,243,2025-03-13 20:39:00,cancelled,Klarna
+55,397,246,2024-01-02 03:55:00,delivered,Apple Pay
+56,435,248,2024-01-12 21:37:00,shipped,Apple Pay
+57,234,250,2025-12-03 10:57:00,delivered,Apple Pay
+58,982,252,2025-04-30 03:11:00,delivered,Klarna
+59,944,253,2025-07-03 10:36:00,delivered,Credit Card
+60,769,257,2025-10-03 18:23:00,delivered,PayPal
+61,487,260,2025-01-15 15:54:00,delivered,Apple Pay
+62,316,263,2024-07-13 12:18:00,delivered,Apple Pay
+63,1070,266,2024-04-28 01:18:00,delivered,Apple Pay
+64,640,268,2024-01-24 20:13:00,shipped,Apple Pay
+65,1108,274,2025-03-30 02:16:00,delivered,Credit Card
+66,104,275,2024-04-18 13:18:00,shipped,Klarna
+67,954,279,2025-04-26 08:14:00,delivered,PayPal
+68,981,282,2025-04-17 06:16:00,shipped,Credit Card
+69,668,284,2025-07-23 20:44:00,delivered,Klarna
+70,883,287,2025-03-21 20:13:00,delivered,Credit Card
+71,128,297,2025-01-13 17:32:00,processing,Apple Pay
+72,736,298,2024-04-22 10:10:00,delivered,Apple Pay
+73,808,299,2025-10-02 10:57:00,delivered,Klarna
+74,997,303,2025-11-04 14:00:00,delivered,Klarna
+75,852,304,2025-04-11 22:56:00,delivered,Credit Card
+76,920,327,2025-01-26 21:43:00,delivered,Klarna
+77,400,331,2025-06-16 11:25:00,delivered,Credit Card
+78,445,335,2025-09-05 21:20:00,delivered,Klarna
+79,365,341,2025-03-27 02:32:00,delivered,Apple Pay
+80,884,343,2024-08-11 21:10:00,delivered,Klarna
+81,531,344,2024-04-15 01:30:00,processing,Apple Pay
+82,88,359,2025-02-19 03:56:00,delivered,PayPal
+83,771,370,2024-06-10 01:53:00,delivered,PayPal
+84,923,373,2025-02-25 07:53:00,delivered,Credit Card
+85,1086,376,2024-04-07 19:56:00,delivered,Klarna
+86,668,384,2024-08-23 04:13:00,delivered,Credit Card
+87,735,388,2024-10-03 07:47:00,delivered,PayPal
+88,123,389,2024-10-14 04:55:00,delivered,PayPal
+89,351,390,2024-12-17 08:44:00,delivered,Apple Pay
+90,833,398,2024-08-11 05:25:00,delivered,Credit Card
+91,186,399,2024-01-17 17:06:00,delivered,Klarna
+92,553,403,2025-12-15 20:01:00,delivered,PayPal
+93,166,404,2025-09-27 11:30:00,delivered,Apple Pay
+94,963,411,2025-12-27 18:58:00,delivered,Apple Pay
+95,1017,415,2024-06-03 06:41:00,delivered,PayPal
+96,476,418,2025-06-16 21:07:00,delivered,Klarna
+97,912,420,2025-04-13 10:15:00,shipped,Credit Card
+98,352,421,2024-09-23 08:59:00,delivered,PayPal
+99,330,423,2025-12-29 17:59:00,delivered,Klarna
+100,315,424,2024-06-14 07:54:00,delivered,Credit Card
+101,72,426,2025-11-12 10:35:00,delivered,PayPal
+102,852,440,2025-03-29 09:35:00,delivered,Apple Pay
+103,359,444,2025-07-23 15:55:00,shipped,Apple Pay
+104,55,447,2024-01-03 05:34:00,refunded,Apple Pay
+105,1053,456,2024-07-17 20:57:00,shipped,Credit Card
+106,1188,459,2024-12-26 04:47:00,processing,Apple Pay
+107,855,463,2025-04-16 02:30:00,delivered,PayPal
+108,229,468,2024-03-20 01:03:00,delivered,PayPal
+109,403,469,2024-04-20 02:53:00,cancelled,Klarna
+110,1101,476,2024-01-05 23:11:00,delivered,PayPal
+111,973,477,2025-01-10 23:45:00,delivered,Klarna
+112,753,484,2024-07-02 00:47:00,delivered,Apple Pay
+113,898,485,2025-06-19 23:11:00,shipped,Klarna
+114,346,487,2024-03-07 12:21:00,shipped,Klarna
+115,1192,489,2025-08-30 09:38:00,shipped,PayPal
+116,204,493,2024-02-24 03:45:00,processing,PayPal
+117,784,494,2025-09-11 22:25:00,delivered,Credit Card
+118,955,496,2024-07-25 10:09:00,delivered,Klarna
+119,797,501,2025-05-14 03:51:00,delivered,Credit Card
+120,751,505,2024-12-24 00:31:00,delivered,Klarna
+121,699,506,2025-01-24 04:20:00,delivered,Apple Pay
+122,1088,517,2025-05-01 14:03:00,delivered,PayPal
+123,1122,520,2024-07-03 01:57:00,delivered,Apple Pay
+124,892,525,2025-02-24 11:45:00,delivered,Klarna
+125,417,526,2025-02-26 09:54:00,delivered,Klarna
+126,636,528,2025-04-20 16:11:00,delivered,Klarna
+127,632,541,2024-01-22 21:08:00,cancelled,Klarna
+128,70,547,2024-10-07 03:21:00,delivered,PayPal
+129,1122,550,2024-11-30 15:14:00,delivered,Apple Pay
+130,356,555,2025-12-04 20:06:00,delivered,Apple Pay
+131,173,556,2025-02-28 11:43:00,cancelled,Credit Card
+132,754,560,2024-06-23 18:55:00,delivered,Klarna
+133,94,570,2024-01-06 09:46:00,delivered,PayPal
+134,576,575,2025-01-04 14:39:00,delivered,Klarna
+135,1007,577,2024-06-03 18:49:00,delivered,Klarna
+136,716,582,2024-04-05 06:59:00,delivered,Klarna
+137,250,586,2025-02-07 12:13:00,refunded,Credit Card
+138,983,588,2025-04-09 21:36:00,processing,Credit Card
+139,190,592,2025-02-12 09:03:00,delivered,Klarna
+140,817,593,2024-04-01 02:20:00,delivered,Apple Pay
+141,612,595,2025-05-17 14:28:00,delivered,Klarna
+142,1046,604,2025-03-11 14:17:00,delivered,Credit Card
+143,519,605,2024-12-29 09:21:00,delivered,Klarna
+144,352,611,2025-11-02 16:17:00,delivered,Klarna
+145,999,622,2025-02-13 16:50:00,delivered,PayPal
+146,1000,623,2024-08-25 22:53:00,delivered,Klarna
+147,647,624,2025-07-20 03:15:00,delivered,PayPal
+148,970,625,2024-04-29 16:08:00,delivered,Klarna
+149,177,630,2025-11-14 15:13:00,shipped,Apple Pay
+150,97,632,2024-01-19 13:03:00,cancelled,Klarna
+151,897,637,2025-04-13 03:50:00,delivered,Credit Card
+152,1037,640,2025-05-26 00:33:00,delivered,Credit Card
+153,503,644,2024-06-04 17:12:00,refunded,Apple Pay
+154,405,654,2024-11-04 03:26:00,delivered,Credit Card
+155,259,655,2025-06-16 18:26:00,delivered,PayPal
+156,484,661,2025-08-18 19:46:00,delivered,Credit Card
+157,1093,662,2025-09-01 08:10:00,delivered,Klarna
+158,1082,689,2024-11-20 13:42:00,delivered,Credit Card
+159,652,696,2025-04-20 17:38:00,delivered,Apple Pay
+160,1137,701,2025-04-07 01:06:00,delivered,Apple Pay
+161,5,710,2025-09-15 16:16:00,delivered,Klarna
+162,912,713,2025-11-19 04:46:00,delivered,Apple Pay
+163,741,727,2025-06-13 03:20:00,delivered,PayPal
+164,685,732,2024-09-13 07:45:00,delivered,Credit Card
+165,208,740,2024-12-13 22:06:00,delivered,Apple Pay
+166,673,741,2025-08-24 06:58:00,delivered,Credit Card
+167,525,743,2024-12-29 13:33:00,delivered,Klarna
+168,90,757,2024-01-31 06:27:00,delivered,Credit Card
+169,351,762,2025-06-23 21:01:00,cancelled,Klarna
+170,550,771,2025-08-18 13:51:00,delivered,Credit Card
+171,811,773,2024-08-11 10:17:00,refunded,Apple Pay
+172,911,775,2025-06-15 11:43:00,delivered,PayPal
+173,1019,777,2024-11-20 08:47:00,shipped,PayPal
+174,1028,779,2025-06-09 18:17:00,delivered,Credit Card
+175,1113,783,2024-09-24 01:33:00,shipped,Credit Card
+176,945,787,2024-12-14 03:03:00,delivered,Apple Pay
+177,285,792,2024-06-06 11:10:00,delivered,Apple Pay
+178,913,803,2024-03-06 13:26:00,delivered,Credit Card
+179,1166,804,2025-05-17 14:54:00,shipped,PayPal
+180,491,809,2024-06-10 09:18:00,delivered,PayPal
+181,801,819,2024-06-21 02:43:00,shipped,Klarna
+182,1091,821,2024-08-09 15:34:00,delivered,PayPal
+183,1071,822,2025-10-18 22:12:00,delivered,Credit Card
+184,864,825,2024-01-29 00:40:00,processing,Apple Pay
+185,343,827,2024-02-15 14:54:00,delivered,Apple Pay
+186,422,844,2025-07-06 02:18:00,delivered,PayPal
+187,456,845,2025-09-14 13:36:00,delivered,Credit Card
+188,337,849,2024-07-21 07:47:00,processing,PayPal
+189,866,852,2025-06-01 21:06:00,delivered,Credit Card
+190,988,853,2024-01-21 13:05:00,delivered,PayPal
+191,615,854,2025-09-01 18:27:00,cancelled,Credit Card
+192,1007,858,2025-02-18 13:50:00,delivered,Credit Card
+193,1003,859,2024-11-11 21:48:00,delivered,PayPal
+194,303,864,2024-09-24 20:35:00,delivered,Klarna
+195,190,866,2025-10-21 23:30:00,delivered,Credit Card
+196,165,867,2025-06-14 07:11:00,delivered,PayPal
+197,518,868,2025-12-09 10:13:00,delivered,Credit Card
+198,784,869,2025-08-23 10:51:00,delivered,PayPal
+199,1200,879,2024-08-28 16:22:00,delivered,PayPal
+200,126,880,2024-09-29 01:46:00,delivered,PayPal
+201,545,882,2025-05-12 17:18:00,delivered,Klarna
+202,667,890,2025-11-25 15:33:00,processing,Klarna
+203,914,895,2024-04-28 17:05:00,delivered,Klarna
+204,528,898,2025-11-12 16:09:00,shipped,PayPal
+205,478,902,2024-08-16 09:08:00,refunded,Credit Card
+206,1097,905,2024-07-13 13:47:00,delivered,PayPal
+207,19,907,2025-07-05 14:43:00,delivered,Credit Card
+208,449,908,2025-05-26 22:49:00,delivered,PayPal
+209,1179,920,2024-04-14 22:06:00,processing,PayPal
+210,971,922,2024-07-02 02:06:00,delivered,PayPal
+211,375,959,2025-03-25 12:56:00,delivered,Apple Pay
+212,179,961,2024-11-08 13:57:00,delivered,PayPal
+213,22,964,2025-03-10 22:03:00,delivered,Apple Pay
+214,831,966,2024-01-15 19:56:00,delivered,Klarna
+215,1165,973,2025-02-07 07:59:00,cancelled,Credit Card
+216,261,985,2024-11-28 13:02:00,shipped,Credit Card
+217,1048,990,2024-07-10 08:44:00,delivered,Klarna
+218,207,1000,2025-03-17 06:08:00,delivered,PayPal
+219,624,1001,2024-04-24 04:09:00,delivered,Klarna
+220,1084,1003,2025-09-11 11:28:00,delivered,PayPal
+221,414,1007,2025-07-01 00:38:00,delivered,Apple Pay
+222,1128,1008,2025-12-29 10:15:00,delivered,Apple Pay
+223,894,1010,2024-03-10 15:27:00,shipped,Apple Pay
+224,19,1016,2025-06-09 15:54:00,delivered,Klarna
+225,756,1021,2024-11-28 03:53:00,shipped,Klarna
+226,22,1023,2024-12-30 08:08:00,delivered,PayPal
+227,810,1027,2024-06-08 14:31:00,delivered,Klarna
+228,385,1031,2024-03-12 05:11:00,delivered,Credit Card
+229,28,1034,2025-10-21 02:10:00,refunded,Apple Pay
+230,588,1047,2024-12-22 03:57:00,refunded,Apple Pay
+231,305,1049,2025-11-02 05:37:00,delivered,Apple Pay
+232,780,1074,2024-06-17 02:07:00,delivered,Credit Card
+233,311,1085,2025-11-29 15:03:00,delivered,PayPal
+234,700,1088,2025-04-03 05:16:00,delivered,Credit Card
+235,367,1094,2025-12-28 14:54:00,processing,Klarna
+236,265,1097,2025-03-27 11:48:00,delivered,Apple Pay
+237,88,1099,2025-09-27 20:19:00,delivered,Klarna
+238,996,1105,2024-08-05 23:06:00,delivered,PayPal
+239,1164,1107,2024-02-02 20:06:00,delivered,Credit Card
+240,111,1112,2024-04-04 13:50:00,delivered,Apple Pay
+241,407,1113,2024-12-23 14:06:00,cancelled,Klarna
+242,330,1114,2025-12-14 13:59:00,delivered,Apple Pay
+243,923,1119,2024-05-08 21:03:00,delivered,Apple Pay
+244,75,1120,2024-08-11 23:26:00,delivered,PayPal
+245,341,1121,2025-09-07 13:34:00,delivered,Credit Card
+246,204,1128,2024-03-30 03:12:00,delivered,PayPal
+247,768,1134,2024-08-17 17:42:00,shipped,Klarna
+248,1063,1137,2025-09-06 11:47:00,delivered,Apple Pay
+249,259,1141,2025-05-31 05:06:00,shipped,Klarna
+250,896,1143,2024-01-12 21:50:00,delivered,Credit Card
+251,455,1146,2024-10-31 07:54:00,delivered,Credit Card
+252,1050,1161,2025-02-13 07:18:00,cancelled,PayPal
+253,785,1176,2024-08-30 18:08:00,delivered,PayPal
+254,1180,1177,2024-01-05 14:30:00,delivered,Apple Pay
+255,76,1178,2025-06-30 17:08:00,delivered,Credit Card
+256,989,1191,2024-08-19 02:36:00,cancelled,Credit Card
+257,723,1192,2025-07-25 08:09:00,delivered,Credit Card
+258,141,1198,2024-10-11 13:55:00,delivered,PayPal
+259,829,1209,2025-02-05 12:40:00,delivered,Apple Pay
+260,590,1211,2025-12-23 19:48:00,delivered,Apple Pay
+261,489,1213,2024-06-23 11:03:00,delivered,Apple Pay
+262,723,1221,2024-11-04 22:55:00,delivered,Klarna
+263,423,1225,2024-04-01 07:05:00,refunded,Apple Pay
+264,2,1235,2024-02-21 08:37:00,delivered,PayPal
+265,197,1244,2024-05-21 17:23:00,cancelled,Credit Card
+266,733,1245,2025-04-24 11:41:00,delivered,Credit Card
+267,261,1248,2025-09-27 18:58:00,delivered,Apple Pay
+268,109,1253,2025-12-19 06:47:00,delivered,PayPal
+269,379,1261,2024-05-26 00:43:00,delivered,Apple Pay
+270,220,1264,2025-04-20 15:00:00,refunded,Klarna
+271,937,1265,2024-05-03 18:25:00,delivered,PayPal
+272,287,1270,2024-10-12 21:29:00,cancelled,Apple Pay
+273,1190,1273,2024-12-22 19:49:00,delivered,Klarna
+274,357,1279,2024-11-24 04:42:00,delivered,Apple Pay
+275,417,1283,2024-02-04 05:54:00,processing,Credit Card
+276,1164,1284,2025-07-13 03:45:00,cancelled,PayPal
+277,1025,1292,2024-11-15 14:03:00,delivered,Apple Pay
+278,62,1294,2024-02-03 11:02:00,delivered,PayPal
+279,166,1298,2025-07-18 16:06:00,shipped,Klarna
+280,73,1299,2025-05-23 16:42:00,shipped,PayPal
+281,157,1310,2024-09-13 18:09:00,delivered,Credit Card
+282,732,1311,2024-08-13 15:48:00,delivered,Credit Card
+283,234,1317,2024-01-22 16:41:00,delivered,Credit Card
+284,787,1318,2024-11-03 02:20:00,delivered,Apple Pay
+285,777,1320,2024-07-07 22:41:00,delivered,Credit Card
+286,224,1324,2025-07-20 14:06:00,delivered,PayPal
+287,132,1334,2025-03-27 06:36:00,delivered,Credit Card
+288,836,1343,2025-10-29 12:40:00,processing,Apple Pay
+289,1041,1346,2025-08-18 23:52:00,delivered,Credit Card
+290,1123,1349,2025-03-04 17:57:00,refunded,Apple Pay
+291,472,1355,2025-04-04 14:37:00,delivered,Apple Pay
+292,406,1359,2024-07-03 15:21:00,delivered,Credit Card
+293,884,1361,2024-01-25 22:13:00,delivered,Apple Pay
+294,1085,1362,2025-02-01 13:24:00,delivered,Apple Pay
+295,152,1365,2024-12-29 15:44:00,delivered,Klarna
+296,1044,1367,2024-03-26 05:54:00,delivered,Apple Pay
+297,246,1380,2025-03-31 14:46:00,delivered,Apple Pay
+298,1051,1383,2025-11-19 02:53:00,delivered,PayPal
+299,79,1384,2025-03-19 04:21:00,delivered,Credit Card
+300,401,1387,2024-09-28 15:57:00,delivered,Credit Card
+301,779,1391,2025-10-08 19:12:00,processing,Credit Card
+302,804,1393,2025-09-04 12:59:00,delivered,PayPal
+303,816,1396,2025-12-22 05:50:00,delivered,Apple Pay
+304,651,1399,2025-02-25 13:24:00,cancelled,Apple Pay
+305,407,1406,2024-06-09 18:43:00,processing,PayPal
+306,1050,1415,2024-01-24 09:47:00,delivered,Credit Card
+307,1038,1418,2024-09-07 13:16:00,delivered,Apple Pay
+308,608,1433,2024-04-30 14:02:00,processing,Apple Pay
+309,556,1434,2025-06-19 12:02:00,cancelled,PayPal
+310,340,1435,2024-05-24 10:31:00,delivered,Apple Pay
+311,761,1436,2025-06-15 19:29:00,processing,Klarna
+312,940,1440,2024-12-04 04:01:00,delivered,Klarna
+313,1197,1443,2024-11-09 12:00:00,delivered,Apple Pay
+314,1025,1451,2024-04-30 08:02:00,delivered,Klarna
+315,896,1454,2025-07-27 14:35:00,delivered,Klarna
+316,749,1456,2025-04-22 21:58:00,shipped,Klarna
+317,1147,1457,2024-07-14 13:53:00,delivered,Apple Pay
+318,860,1466,2024-05-02 02:39:00,delivered,Apple Pay
+319,1164,1474,2025-12-14 04:05:00,delivered,PayPal
+320,272,1478,2024-11-13 02:08:00,cancelled,Credit Card
+321,921,1482,2025-10-08 22:54:00,delivered,Apple Pay
+322,1199,1483,2025-01-29 04:55:00,delivered,Klarna
+323,889,1484,2024-12-21 22:19:00,processing,Apple Pay
+324,237,1487,2025-06-13 22:58:00,shipped,Credit Card
+325,616,1497,2025-09-04 00:01:00,delivered,PayPal
+326,1096,1519,2025-01-08 05:03:00,refunded,Credit Card
+327,786,1520,2025-11-21 03:37:00,delivered,PayPal
+328,891,1522,2024-02-19 15:08:00,delivered,Apple Pay
+329,563,1537,2025-12-06 06:37:00,delivered,PayPal
+330,862,1542,2025-10-12 19:47:00,delivered,Apple Pay
+331,1143,1543,2024-01-13 11:35:00,processing,PayPal
+332,253,1551,2024-04-09 13:40:00,delivered,Apple Pay
+333,593,1552,2024-07-01 05:55:00,delivered,Credit Card
+334,651,1555,2025-05-29 18:50:00,delivered,Credit Card
+335,798,1563,2025-07-19 17:43:00,delivered,Klarna
+336,1183,1566,2025-04-17 14:36:00,delivered,Apple Pay
+337,152,1576,2025-04-14 23:11:00,delivered,Apple Pay
+338,702,1577,2024-10-29 23:26:00,delivered,PayPal
+339,901,1581,2025-11-20 09:15:00,cancelled,Apple Pay
+340,746,1584,2025-06-05 01:13:00,delivered,Apple Pay
+341,133,1588,2024-12-16 08:19:00,shipped,Klarna
+342,508,1593,2024-09-07 10:08:00,delivered,PayPal
+343,545,1595,2025-07-19 08:16:00,delivered,Credit Card
+344,105,1598,2024-11-22 20:53:00,delivered,Apple Pay
+345,397,1609,2024-04-21 08:39:00,delivered,PayPal
+346,1170,1611,2025-11-19 05:19:00,shipped,Credit Card
+347,983,1622,2025-08-30 16:01:00,delivered,PayPal
+348,48,1632,2024-05-23 04:19:00,delivered,PayPal
+349,997,1633,2024-02-19 16:18:00,delivered,Apple Pay
+350,34,1634,2025-08-02 13:31:00,delivered,Credit Card
+351,39,1642,2024-01-09 08:07:00,delivered,Credit Card
+352,411,1644,2025-08-11 12:59:00,shipped,Credit Card
+353,1093,1646,2025-09-08 03:02:00,delivered,PayPal
+354,621,1648,2024-06-16 13:38:00,cancelled,Apple Pay
+355,728,1649,2024-01-28 06:04:00,delivered,Apple Pay
+356,1185,1653,2025-06-12 03:16:00,shipped,Klarna
+357,431,1655,2024-04-02 16:28:00,cancelled,Apple Pay
+358,616,1658,2024-08-22 22:20:00,delivered,Apple Pay
+359,289,1660,2024-09-11 06:01:00,shipped,Apple Pay
+360,288,1661,2025-12-12 16:21:00,cancelled,Apple Pay
+361,372,1664,2025-01-08 04:25:00,delivered,Apple Pay
+362,627,1665,2025-02-17 21:39:00,processing,Klarna
+363,512,1676,2024-08-19 09:15:00,shipped,Credit Card
+364,999,1685,2025-07-16 15:54:00,delivered,Credit Card
+365,1105,1693,2024-08-23 23:36:00,delivered,Klarna
+366,497,1700,2025-02-04 05:59:00,delivered,Apple Pay
+367,965,1705,2024-08-25 22:58:00,delivered,Credit Card
+368,700,1707,2024-10-05 02:49:00,delivered,PayPal
+369,515,1713,2024-12-31 02:06:00,delivered,Apple Pay
+370,498,1714,2025-08-22 15:52:00,delivered,Credit Card
+371,213,1715,2025-12-26 16:32:00,delivered,Credit Card
+372,202,1717,2025-08-12 04:02:00,delivered,Klarna
+373,1189,1718,2025-11-19 23:48:00,delivered,Credit Card
+374,936,1723,2024-09-16 11:57:00,delivered,Klarna
+375,539,1725,2024-06-13 07:20:00,shipped,Credit Card
+376,660,1726,2025-02-14 12:22:00,delivered,Apple Pay
+377,183,1727,2024-12-07 13:08:00,delivered,PayPal
+378,467,1728,2024-11-20 09:40:00,delivered,PayPal
+379,636,1732,2025-06-02 23:28:00,delivered,PayPal
+380,1103,1733,2024-07-01 14:08:00,delivered,Credit Card
+381,26,1740,2024-10-30 07:36:00,shipped,Klarna
+382,899,1741,2025-02-28 17:39:00,delivered,PayPal
+383,459,1749,2025-04-21 09:45:00,delivered,Credit Card
+384,109,1758,2025-12-30 11:46:00,shipped,PayPal
+385,131,1759,2025-06-26 15:06:00,delivered,Credit Card
+386,122,1767,2025-11-30 11:16:00,delivered,Klarna
+387,1021,1770,2024-07-05 18:23:00,processing,PayPal
+388,491,1778,2025-05-17 07:22:00,refunded,Klarna
+389,589,1785,2025-12-01 22:39:00,delivered,Credit Card
+390,32,1792,2024-02-16 13:25:00,shipped,Klarna
+391,320,1795,2024-05-25 19:22:00,delivered,Klarna
+392,866,1796,2025-11-27 19:16:00,processing,PayPal
+393,237,1801,2024-06-11 15:09:00,delivered,PayPal
+394,414,1804,2024-03-29 19:16:00,shipped,Apple Pay
+395,514,1810,2024-06-28 12:43:00,delivered,Klarna
+396,296,1822,2024-10-20 20:47:00,delivered,Credit Card
+397,527,1823,2024-06-13 13:07:00,delivered,Apple Pay
+398,295,1824,2024-02-13 15:29:00,delivered,Klarna
+399,796,1827,2025-04-19 12:18:00,delivered,Apple Pay
+400,745,1829,2025-04-19 19:04:00,delivered,Apple Pay
+401,629,1830,2024-08-06 13:15:00,delivered,Apple Pay
+402,927,1831,2024-11-03 20:55:00,delivered,Apple Pay
+403,1130,1832,2024-06-09 22:02:00,delivered,Credit Card
+404,560,1834,2025-11-27 19:50:00,delivered,PayPal
+405,622,1841,2024-04-13 18:16:00,delivered,PayPal
+406,851,1842,2024-05-01 18:25:00,delivered,Klarna
+407,1132,1843,2025-10-05 17:03:00,shipped,Credit Card
+408,688,1859,2025-01-10 18:07:00,delivered,Klarna
+409,944,1866,2025-10-08 11:29:00,delivered,Klarna
+410,381,1868,2024-04-03 22:46:00,delivered,Apple Pay
+411,1085,1870,2024-07-16 16:40:00,delivered,Apple Pay
+412,405,1873,2024-09-26 05:13:00,delivered,Apple Pay
+413,254,1874,2025-12-20 03:41:00,delivered,PayPal
+414,467,1875,2024-06-15 13:22:00,delivered,PayPal
+415,1024,1883,2024-11-03 16:16:00,cancelled,Klarna
+416,946,1885,2024-11-28 13:29:00,delivered,Klarna
+417,29,1888,2025-03-20 22:23:00,delivered,Credit Card
+418,765,1897,2025-12-06 05:23:00,delivered,Klarna
+419,37,1898,2025-04-02 11:44:00,delivered,Klarna
+420,479,1899,2024-11-16 22:12:00,delivered,Credit Card
+421,261,1901,2024-11-25 22:04:00,processing,Credit Card
+422,1047,1903,2024-04-07 13:30:00,delivered,Credit Card
+423,644,1909,2025-09-11 17:30:00,delivered,Apple Pay
+424,254,1917,2024-02-23 11:53:00,delivered,PayPal
+425,318,1925,2025-07-15 03:26:00,delivered,Credit Card
+426,471,1931,2025-08-19 16:14:00,delivered,Apple Pay
+427,444,1940,2024-07-04 11:03:00,delivered,Credit Card
+428,420,1948,2024-05-03 21:42:00,delivered,Klarna
+429,1188,1950,2025-12-12 18:31:00,delivered,Apple Pay
+430,773,1952,2024-01-31 01:33:00,shipped,PayPal
+431,576,1954,2025-12-27 10:17:00,delivered,PayPal
+432,50,1955,2025-11-18 09:32:00,refunded,Credit Card
+433,1145,1957,2025-12-20 16:21:00,delivered,Klarna
+434,968,1959,2025-07-11 05:39:00,shipped,Apple Pay
+435,836,1963,2025-01-03 14:23:00,delivered,Apple Pay
+436,682,1964,2025-01-02 20:50:00,delivered,Credit Card
+437,9,1969,2024-09-17 18:00:00,delivered,Apple Pay
+438,720,1972,2025-02-21 23:45:00,delivered,Klarna
+439,628,1975,2024-09-04 12:39:00,delivered,Klarna
+440,962,1986,2024-02-05 11:37:00,delivered,Klarna
+441,218,1998,2025-03-04 15:08:00,delivered,Credit Card
+442,865,1999,2024-03-09 02:26:00,delivered,PayPal
+443,733,2000,2025-05-01 13:41:00,delivered,Klarna
+444,282,2001,2024-05-03 01:05:00,delivered,Klarna
+445,261,2014,2025-05-05 19:58:00,delivered,Klarna
+446,887,2016,2025-09-06 01:38:00,cancelled,PayPal
+447,700,2018,2024-11-06 18:40:00,delivered,Apple Pay
+448,556,2023,2024-10-22 19:52:00,shipped,Klarna
+449,664,2024,2024-09-02 18:13:00,delivered,Credit Card
+450,386,2026,2025-09-19 05:33:00,delivered,Apple Pay
+451,793,2036,2024-11-16 03:47:00,processing,PayPal
+452,112,2037,2024-02-12 03:45:00,cancelled,PayPal
+453,833,2045,2024-08-14 08:20:00,delivered,Klarna
+454,452,2046,2024-10-13 03:09:00,processing,Klarna
+455,1007,2050,2025-03-23 17:07:00,delivered,Credit Card
+456,562,2053,2024-09-11 23:12:00,processing,Apple Pay
+457,962,2054,2024-01-25 22:43:00,delivered,Klarna
+458,133,2055,2025-04-09 00:18:00,shipped,Credit Card
+459,737,2056,2025-01-25 01:19:00,delivered,Apple Pay
+460,1060,2059,2025-09-05 17:35:00,delivered,Klarna
+461,782,2060,2025-01-08 02:10:00,shipped,Credit Card
+462,1026,2070,2025-05-31 02:43:00,cancelled,Klarna
+463,773,2074,2024-05-19 01:03:00,delivered,Klarna
+464,302,2081,2025-04-05 19:26:00,cancelled,Klarna
+465,619,2082,2025-02-09 07:23:00,delivered,Credit Card
+466,900,2083,2024-09-15 16:39:00,delivered,Apple Pay
+467,1050,2087,2025-07-18 16:17:00,delivered,Credit Card
+468,669,2092,2024-10-18 12:08:00,delivered,Apple Pay
+469,898,2093,2025-05-14 14:25:00,delivered,Credit Card
+470,273,2098,2024-07-18 14:49:00,delivered,Apple Pay
+471,311,2099,2025-03-13 17:51:00,delivered,PayPal
+472,1066,2105,2025-11-29 10:20:00,delivered,Credit Card
+473,616,2107,2025-05-26 00:41:00,delivered,Apple Pay
+474,167,2111,2024-09-05 06:21:00,delivered,Klarna
+475,689,2116,2024-06-12 19:30:00,delivered,Credit Card
+476,752,2120,2025-11-26 23:23:00,delivered,Apple Pay
+477,597,2124,2025-09-22 17:19:00,delivered,Klarna
+478,65,2136,2024-09-15 12:15:00,delivered,Credit Card
+479,1015,2141,2024-10-11 07:19:00,delivered,PayPal
+480,414,2144,2024-08-04 05:25:00,delivered,Credit Card
+481,403,2146,2025-03-22 01:11:00,refunded,PayPal
+482,30,2158,2025-12-02 13:26:00,delivered,PayPal
+483,983,2159,2024-01-22 04:15:00,delivered,Apple Pay
+484,874,2161,2024-07-28 00:15:00,cancelled,Klarna
+485,219,2180,2024-02-26 10:56:00,delivered,Klarna
+486,153,2182,2025-06-27 11:14:00,refunded,Klarna
+487,508,2193,2024-03-24 10:53:00,processing,Credit Card
+488,796,2198,2024-07-16 16:37:00,delivered,Credit Card
+489,272,2203,2025-12-29 02:40:00,cancelled,Klarna
+490,253,2207,2025-01-12 11:08:00,delivered,Credit Card
+491,888,2211,2025-04-19 06:20:00,delivered,Klarna
+492,36,2217,2024-08-28 21:22:00,cancelled,Klarna
+493,1058,2220,2024-11-13 23:46:00,delivered,PayPal
+494,1158,2227,2025-07-31 11:46:00,processing,Apple Pay
+495,34,2230,2025-12-07 03:22:00,delivered,Klarna
+496,842,2231,2024-02-14 07:55:00,delivered,Apple Pay
+497,149,2232,2024-04-15 22:39:00,delivered,Credit Card
+498,921,2244,2024-08-19 20:18:00,delivered,Credit Card
+499,885,2246,2024-06-06 23:02:00,delivered,Credit Card
+500,1066,2250,2025-07-22 22:53:00,delivered,Klarna
+501,1190,2257,2025-12-31 00:23:00,delivered,Credit Card
+502,660,2264,2025-04-16 07:12:00,delivered,Apple Pay
+503,50,2266,2024-02-01 02:45:00,delivered,Klarna
+504,1033,2270,2025-10-23 10:30:00,delivered,PayPal
+505,1027,2273,2025-09-28 02:15:00,shipped,PayPal
+506,483,2277,2025-02-26 05:04:00,shipped,Apple Pay
+507,1182,2279,2025-01-19 23:44:00,delivered,Apple Pay
+508,963,2280,2024-02-24 14:21:00,delivered,Klarna
+509,1077,2282,2024-07-08 05:28:00,delivered,Apple Pay
+510,364,2285,2025-07-14 15:39:00,delivered,Credit Card
+511,819,2287,2024-10-01 08:31:00,processing,Klarna
+512,766,2293,2024-10-24 02:28:00,delivered,Apple Pay
+513,275,2299,2025-04-21 20:43:00,delivered,Klarna
+514,254,2305,2025-07-11 01:58:00,delivered,PayPal
+515,158,2308,2024-03-26 20:49:00,delivered,PayPal
+516,671,2309,2025-02-02 04:21:00,refunded,Klarna
+517,55,2311,2024-01-31 19:36:00,delivered,Credit Card
+518,119,2316,2024-03-19 10:54:00,refunded,Credit Card
+519,286,2319,2025-02-21 07:00:00,delivered,PayPal
+520,417,2327,2025-01-04 12:34:00,delivered,PayPal
+521,83,2333,2024-04-28 07:30:00,delivered,Apple Pay
+522,63,2350,2025-10-19 15:36:00,shipped,PayPal
+523,741,2352,2025-10-27 08:08:00,shipped,Credit Card
+524,832,2356,2025-08-27 11:38:00,delivered,Klarna
+525,299,2359,2024-07-13 17:05:00,delivered,Credit Card
+526,165,2367,2024-10-27 21:11:00,processing,Klarna
+527,920,2372,2024-05-24 00:42:00,delivered,Klarna
+528,267,2373,2025-09-02 04:35:00,delivered,Klarna
+529,138,2377,2024-07-18 06:19:00,delivered,Credit Card
+530,272,2378,2024-11-17 12:56:00,delivered,Credit Card
+531,897,2393,2024-08-27 15:25:00,delivered,Klarna
+532,1105,2394,2024-09-05 04:20:00,delivered,Credit Card
+533,1017,2398,2024-08-29 13:29:00,delivered,PayPal
+534,357,2404,2024-03-15 19:27:00,delivered,Apple Pay
+535,936,2405,2025-08-31 02:05:00,delivered,PayPal
+536,1120,2407,2024-01-17 05:56:00,delivered,Apple Pay
+537,678,2408,2024-02-04 21:06:00,delivered,Credit Card
+538,656,2419,2025-06-12 18:48:00,shipped,Apple Pay
+539,1090,2420,2024-11-21 22:34:00,delivered,PayPal
+540,1166,2423,2024-02-09 02:11:00,refunded,PayPal
+541,273,2427,2025-11-30 18:00:00,delivered,Apple Pay
+542,212,2429,2024-12-14 13:21:00,delivered,PayPal
+543,1003,2435,2025-06-15 08:30:00,refunded,Apple Pay
+544,670,2442,2024-12-01 06:30:00,delivered,Apple Pay
+545,922,2452,2025-07-05 14:38:00,delivered,Apple Pay
+546,238,2460,2024-11-29 10:58:00,delivered,PayPal
+547,374,2462,2025-11-29 04:40:00,cancelled,Credit Card
+548,1075,2463,2025-09-23 12:52:00,delivered,Credit Card
+549,60,2481,2024-11-29 06:20:00,delivered,Credit Card
+550,1021,2489,2025-09-18 00:10:00,shipped,PayPal
+551,1123,2496,2024-07-11 05:45:00,delivered,Apple Pay
+552,1063,2498,2025-05-30 17:12:00,delivered,Klarna
+553,657,2503,2024-04-22 15:16:00,delivered,Klarna
+554,408,2506,2025-05-04 09:59:00,delivered,Apple Pay
+555,117,2507,2025-09-18 07:24:00,delivered,PayPal
+556,963,2508,2024-03-25 06:45:00,delivered,PayPal
+557,35,2525,2024-04-09 08:23:00,delivered,Credit Card
+558,267,2527,2024-08-05 00:39:00,delivered,Credit Card
+559,175,2531,2025-03-17 15:03:00,delivered,Credit Card
+560,267,2532,2024-05-09 10:41:00,delivered,Credit Card
+561,702,2533,2024-11-23 09:27:00,shipped,Klarna
+562,713,2538,2025-01-15 09:54:00,shipped,Klarna
+563,890,2540,2024-01-03 03:58:00,processing,Klarna
+564,825,2553,2024-06-09 15:29:00,delivered,Apple Pay
+565,958,2558,2024-05-07 08:51:00,delivered,Apple Pay
+566,1200,2559,2024-08-29 17:58:00,shipped,Klarna
+567,1056,2569,2025-11-16 18:52:00,delivered,Klarna
+568,541,2571,2024-06-18 14:22:00,delivered,PayPal
+569,1101,2578,2025-05-30 21:35:00,shipped,Credit Card
+570,730,2581,2025-06-18 17:28:00,delivered,Credit Card
+571,902,2582,2025-06-03 11:45:00,processing,PayPal
+572,779,2585,2025-07-30 03:18:00,delivered,PayPal
+573,868,2591,2024-04-25 12:51:00,delivered,PayPal
+574,509,2592,2024-06-30 15:30:00,shipped,Apple Pay
+575,771,2596,2025-01-27 17:26:00,processing,PayPal
+576,1080,2603,2025-03-31 20:47:00,delivered,PayPal
+577,509,2605,2025-01-01 22:40:00,delivered,Klarna
+578,835,2607,2024-01-01 10:46:00,delivered,Credit Card
+579,522,2608,2024-11-24 18:57:00,delivered,Klarna
+580,164,2616,2025-03-29 08:46:00,delivered,Credit Card
+581,464,2617,2024-11-30 19:42:00,delivered,PayPal
+582,510,2619,2025-12-16 18:54:00,delivered,Apple Pay
+583,639,2620,2025-06-02 13:23:00,delivered,Apple Pay
+584,185,2621,2024-12-01 11:28:00,delivered,Credit Card
+585,101,2622,2024-04-23 04:26:00,delivered,Apple Pay
+586,370,2623,2024-02-29 22:02:00,delivered,Credit Card
+587,782,2624,2025-12-12 02:07:00,delivered,Credit Card
+588,1173,2629,2024-11-04 05:22:00,shipped,Credit Card
+589,367,2630,2024-02-18 10:58:00,delivered,Apple Pay
+590,28,2648,2024-10-06 14:34:00,delivered,Klarna
+591,791,2652,2025-06-29 02:51:00,delivered,PayPal
+592,1035,2669,2024-10-20 18:00:00,delivered,Credit Card
+593,536,2671,2024-09-25 14:04:00,delivered,Klarna
+594,657,2674,2024-09-03 20:45:00,delivered,Credit Card
+595,418,2681,2025-07-24 20:47:00,delivered,Credit Card
+596,1161,2684,2024-08-03 05:54:00,delivered,Credit Card
+597,1184,2685,2025-07-24 06:36:00,delivered,Klarna
+598,240,2686,2024-01-16 05:16:00,delivered,Apple Pay
+599,93,2688,2024-01-31 18:18:00,delivered,PayPal
+600,175,2692,2025-08-26 17:12:00,delivered,Apple Pay
+601,572,2696,2024-12-04 01:04:00,delivered,Klarna
+602,461,2700,2024-10-15 02:02:00,delivered,PayPal
+603,1071,2702,2025-09-21 01:15:00,delivered,Credit Card
+604,1095,2704,2025-08-04 19:34:00,delivered,Apple Pay
+605,879,2708,2024-07-03 12:18:00,delivered,Apple Pay
+606,1046,2714,2024-11-17 03:51:00,delivered,Credit Card
+607,978,2719,2024-12-08 17:09:00,shipped,PayPal
+608,279,2726,2024-10-12 15:33:00,delivered,Credit Card
+609,640,2738,2025-07-29 22:34:00,delivered,PayPal
+610,968,2741,2024-04-28 14:17:00,cancelled,Klarna
+611,170,2743,2024-08-07 01:02:00,shipped,Credit Card
+612,1123,2749,2024-08-12 23:00:00,delivered,Klarna
+613,20,2755,2025-08-31 02:12:00,delivered,Klarna
+614,665,2756,2024-04-19 01:34:00,delivered,Klarna
+615,170,2763,2025-11-13 04:15:00,shipped,Credit Card
+616,25,2772,2024-07-27 23:45:00,delivered,Klarna
+617,145,2778,2024-02-04 01:56:00,delivered,Klarna
+618,768,2784,2024-08-18 00:06:00,delivered,Credit Card
+619,322,2785,2024-12-08 10:34:00,delivered,PayPal
+620,935,2795,2024-12-08 19:42:00,delivered,PayPal
+621,290,2799,2025-04-13 12:12:00,shipped,Credit Card
+622,947,2800,2025-04-19 00:45:00,delivered,Apple Pay
+623,750,2805,2025-08-02 04:24:00,delivered,PayPal
+624,443,2810,2024-03-09 17:49:00,delivered,PayPal
+625,1192,2811,2025-05-06 07:03:00,delivered,Credit Card
+626,637,2812,2024-02-24 21:10:00,delivered,Apple Pay
+627,27,2819,2024-05-10 02:25:00,shipped,Klarna
+628,261,2821,2025-12-13 04:07:00,delivered,Credit Card
+629,520,2823,2025-02-09 06:29:00,delivered,Credit Card
+630,852,2827,2025-11-30 22:52:00,delivered,Credit Card
+631,806,2833,2025-04-16 01:31:00,processing,Apple Pay
+632,124,2835,2024-11-06 19:14:00,delivered,PayPal
+633,1163,2838,2025-03-02 11:59:00,delivered,Klarna
+634,343,2839,2025-04-09 07:24:00,delivered,Credit Card
+635,889,2840,2024-04-30 03:41:00,delivered,PayPal
+636,1010,2844,2025-08-31 22:16:00,delivered,Apple Pay
+637,412,2847,2025-07-27 11:18:00,processing,Klarna
+638,1089,2849,2024-08-29 08:02:00,delivered,PayPal
+639,551,2853,2025-05-26 11:02:00,delivered,Klarna
+640,1030,2856,2025-01-26 03:32:00,delivered,Klarna
+641,915,2861,2024-07-05 03:56:00,delivered,Klarna
+642,730,2869,2024-06-20 06:01:00,delivered,PayPal
+643,1084,2884,2025-10-04 22:48:00,processing,PayPal
+644,248,2895,2025-06-01 07:07:00,delivered,Apple Pay
+645,537,2899,2025-06-30 09:21:00,cancelled,PayPal
+646,1042,2902,2024-01-18 21:00:00,delivered,Credit Card
+647,557,2907,2025-02-10 23:19:00,delivered,Credit Card
+648,749,2912,2025-01-30 02:25:00,refunded,Apple Pay
+649,93,2913,2025-01-05 10:30:00,refunded,PayPal
+650,1017,2920,2024-04-08 05:03:00,delivered,Klarna
+651,151,2921,2024-07-25 19:13:00,delivered,Klarna
+652,991,2924,2024-08-24 03:44:00,delivered,Klarna
+653,783,2929,2024-12-02 10:28:00,delivered,PayPal
+654,715,2932,2025-05-12 13:01:00,delivered,Klarna
+655,874,2937,2025-12-08 02:21:00,delivered,Credit Card
+656,687,2946,2025-09-18 12:44:00,delivered,Klarna
+657,840,2952,2024-09-27 00:34:00,delivered,Klarna
+658,861,2954,2024-05-11 21:06:00,delivered,Credit Card
+659,690,2960,2025-04-28 18:37:00,shipped,Credit Card
+660,624,2962,2025-01-25 03:05:00,delivered,Credit Card
+661,112,2963,2024-01-29 05:11:00,delivered,Klarna
+662,833,2973,2024-07-31 20:11:00,delivered,Klarna
+663,998,2978,2025-03-24 09:52:00,delivered,Apple Pay
+664,22,2987,2025-03-24 14:31:00,delivered,Credit Card
+665,482,2991,2024-01-30 07:09:00,delivered,Credit Card
+666,1191,2993,2024-01-17 02:40:00,delivered,Klarna
+667,272,2994,2024-10-26 02:45:00,delivered,Credit Card
+668,382,3004,2024-04-12 04:48:00,delivered,Apple Pay
+669,152,3007,2025-04-10 02:30:00,shipped,PayPal
+670,795,3011,2024-09-17 08:24:00,delivered,Apple Pay
+671,784,3014,2024-07-15 08:15:00,delivered,Klarna
+672,38,3016,2024-11-08 17:18:00,delivered,PayPal
+673,1189,3017,2024-12-04 00:48:00,processing,Credit Card
+674,716,3019,2024-03-14 20:15:00,delivered,Apple Pay
+675,291,3025,2025-09-11 04:05:00,cancelled,Klarna
+676,1192,3028,2025-02-15 08:30:00,delivered,PayPal
+677,894,3060,2024-09-06 08:09:00,processing,PayPal
+678,1103,3071,2025-06-19 04:08:00,cancelled,Credit Card
+679,717,3075,2025-11-07 16:13:00,cancelled,Klarna
+680,1033,3087,2024-11-05 04:16:00,delivered,Klarna
+681,1099,3089,2025-06-30 04:22:00,delivered,Credit Card
+682,820,3093,2024-10-23 18:17:00,delivered,PayPal
+683,390,3096,2025-11-12 01:57:00,cancelled,PayPal
+684,1108,3097,2025-07-18 08:57:00,refunded,Klarna
+685,218,3098,2025-07-20 11:37:00,refunded,Apple Pay
+686,95,3100,2025-11-26 13:06:00,delivered,Credit Card
+687,209,3101,2025-08-29 19:40:00,delivered,Apple Pay
+688,259,3111,2024-04-29 11:07:00,delivered,Apple Pay
+689,457,3116,2025-09-07 13:28:00,delivered,Credit Card
+690,750,3129,2025-10-15 06:26:00,delivered,Klarna
+691,412,3135,2024-09-02 21:42:00,delivered,Klarna
+692,1141,3137,2024-03-10 12:15:00,delivered,PayPal
+693,1017,3143,2024-03-31 00:57:00,shipped,PayPal
+694,938,3153,2025-08-19 12:35:00,delivered,Klarna
+695,760,3154,2025-05-17 11:33:00,delivered,PayPal
+696,1065,3155,2024-05-09 17:13:00,delivered,Klarna
+697,152,3158,2024-05-20 09:37:00,delivered,Klarna
+698,802,3162,2025-06-19 03:09:00,shipped,PayPal
+699,61,3163,2024-08-02 17:05:00,cancelled,Apple Pay
+700,97,3168,2025-01-14 10:58:00,delivered,Credit Card
+701,867,3169,2025-08-22 06:35:00,shipped,Apple Pay
+702,249,3172,2024-05-04 19:37:00,delivered,Klarna
+703,510,3173,2025-06-29 05:19:00,delivered,Apple Pay
+704,276,3174,2025-10-23 10:38:00,cancelled,Klarna
+705,124,3181,2025-12-22 01:40:00,delivered,Klarna
+706,88,3186,2025-11-06 05:49:00,cancelled,Apple Pay
+707,605,3189,2024-06-30 17:19:00,shipped,Apple Pay
+708,141,3190,2025-12-22 21:54:00,delivered,Apple Pay
+709,946,3191,2024-11-27 22:19:00,delivered,PayPal
+710,77,3193,2024-07-12 22:12:00,delivered,Credit Card
+711,246,3204,2024-04-18 13:29:00,delivered,Klarna
+712,134,3206,2025-06-03 16:19:00,delivered,Credit Card
+713,715,3210,2024-07-16 17:09:00,shipped,Klarna
+714,946,3214,2024-05-17 01:00:00,shipped,PayPal
+715,558,3216,2024-04-12 18:54:00,delivered,PayPal
+716,1115,3219,2025-04-21 01:22:00,delivered,Credit Card
+717,310,3220,2025-02-03 09:09:00,delivered,Apple Pay
+718,296,3222,2024-07-08 09:30:00,delivered,Apple Pay
+719,919,3226,2025-12-12 20:43:00,delivered,PayPal
+720,1114,3229,2025-08-20 00:27:00,delivered,Apple Pay
+721,184,3232,2024-07-13 01:45:00,shipped,PayPal
+722,141,3237,2025-04-30 00:33:00,processing,Apple Pay
+723,862,3244,2025-10-18 21:01:00,delivered,Apple Pay
+724,268,3245,2025-04-26 14:15:00,delivered,PayPal
+725,615,3246,2025-07-24 02:11:00,delivered,Apple Pay
+726,829,3250,2025-12-20 09:48:00,delivered,Apple Pay
+727,49,3254,2025-06-08 00:26:00,delivered,Klarna
+728,1162,3256,2024-05-13 02:48:00,delivered,Klarna
+729,20,3261,2024-06-21 03:32:00,delivered,Apple Pay
+730,633,3277,2024-06-02 00:17:00,delivered,PayPal
+731,513,3280,2024-10-17 19:03:00,processing,Apple Pay
+732,194,3289,2025-07-27 05:44:00,delivered,Klarna
+733,114,3293,2024-09-27 14:47:00,shipped,Apple Pay
+734,360,3295,2024-07-24 05:50:00,delivered,Credit Card
+735,875,3296,2024-03-11 11:56:00,delivered,PayPal
+736,542,3297,2025-06-29 22:34:00,refunded,Klarna
+737,364,3300,2024-05-27 14:30:00,delivered,PayPal
+738,376,3306,2025-02-07 14:18:00,refunded,Credit Card
+739,299,3313,2024-05-08 07:31:00,delivered,PayPal
+740,526,3317,2025-08-11 05:07:00,delivered,Klarna
+741,511,3320,2024-01-03 21:54:00,cancelled,Klarna
+742,830,3323,2025-02-18 09:08:00,delivered,PayPal
+743,382,3326,2024-09-10 00:43:00,delivered,Credit Card
+744,340,3338,2025-12-24 04:24:00,delivered,Klarna
+745,851,3341,2024-04-18 13:09:00,delivered,Credit Card
+746,787,3343,2024-09-14 16:55:00,delivered,Credit Card
+747,218,3345,2024-01-08 07:12:00,delivered,Apple Pay
+748,747,3353,2025-12-15 00:48:00,delivered,Apple Pay
+749,578,3357,2024-08-05 00:02:00,shipped,PayPal
+750,96,3361,2024-05-30 03:29:00,delivered,Apple Pay
+751,747,3362,2025-07-17 12:48:00,delivered,PayPal
+752,1005,3366,2025-06-01 18:54:00,delivered,Klarna
+753,771,3371,2025-10-16 03:07:00,delivered,Apple Pay
+754,251,3376,2025-01-05 13:52:00,processing,PayPal
+755,822,3386,2025-05-02 14:34:00,cancelled,PayPal
+756,1072,3389,2025-02-06 18:57:00,delivered,Apple Pay
+757,686,3390,2025-01-14 08:44:00,shipped,Klarna
+758,1075,3391,2025-09-10 05:38:00,processing,Klarna
+759,19,3393,2024-11-17 07:41:00,shipped,Klarna
+760,923,3394,2024-03-01 00:01:00,delivered,Apple Pay
+761,1080,3397,2024-09-22 05:32:00,refunded,Apple Pay
+762,154,3400,2025-04-20 12:50:00,delivered,Klarna
+763,248,3401,2025-05-18 03:32:00,delivered,PayPal
+764,407,3411,2024-08-01 06:11:00,delivered,Credit Card
+765,573,3412,2025-01-20 19:17:00,delivered,Klarna
+766,461,3417,2024-05-10 15:29:00,delivered,PayPal
+767,341,3422,2025-07-20 21:10:00,delivered,Credit Card
+768,1002,3423,2024-09-28 19:59:00,delivered,Klarna
+769,928,3424,2024-01-01 18:03:00,delivered,Credit Card
+770,344,3431,2024-09-07 11:57:00,delivered,Klarna
+771,679,3432,2024-12-18 01:45:00,processing,Apple Pay
+772,584,3435,2025-12-12 06:52:00,shipped,Klarna
+773,1103,3438,2025-10-22 08:25:00,delivered,PayPal
+774,201,3445,2025-08-23 05:13:00,delivered,PayPal
+775,1177,3461,2024-07-22 07:02:00,delivered,Apple Pay
+776,888,3464,2024-10-08 02:58:00,processing,PayPal
+777,516,3473,2024-07-03 20:17:00,delivered,Klarna
+778,702,3477,2024-02-23 18:56:00,shipped,Klarna
+779,185,3487,2025-03-31 13:57:00,delivered,PayPal
+780,228,3488,2024-07-29 07:22:00,delivered,PayPal
+781,143,3495,2025-04-29 10:55:00,delivered,Apple Pay
+782,346,3498,2024-10-20 18:21:00,delivered,PayPal
+783,1168,3501,2024-01-12 05:53:00,delivered,Apple Pay
+784,7,3505,2025-09-01 11:23:00,delivered,Credit Card
+785,876,3509,2024-02-21 10:11:00,delivered,Apple Pay
+786,169,3512,2025-07-09 16:17:00,delivered,Klarna
+787,852,3513,2024-09-19 15:01:00,delivered,Credit Card
+788,306,3517,2025-04-08 17:29:00,delivered,Apple Pay
+789,278,3524,2024-07-07 00:29:00,delivered,Credit Card
+790,974,3525,2025-08-11 20:18:00,delivered,Credit Card
+791,965,3528,2024-07-29 18:39:00,delivered,Klarna
+792,242,3532,2025-12-12 14:35:00,delivered,Apple Pay
+793,31,3536,2025-04-30 07:49:00,cancelled,Credit Card
+794,697,3546,2025-07-05 14:14:00,delivered,Credit Card
+795,155,3549,2025-04-22 23:35:00,delivered,PayPal
+796,673,3554,2024-01-02 07:52:00,shipped,PayPal
+797,112,3555,2025-09-05 04:34:00,refunded,Credit Card
+798,359,3566,2025-03-07 07:05:00,delivered,Apple Pay
+799,652,3575,2024-05-16 22:27:00,delivered,PayPal
+800,820,3578,2025-12-19 10:18:00,delivered,PayPal
+801,1021,3580,2024-09-11 17:13:00,delivered,Klarna
+802,1155,3586,2025-09-26 04:30:00,cancelled,Apple Pay
+803,930,3587,2025-08-05 18:46:00,processing,PayPal
+804,773,3588,2025-09-16 19:11:00,processing,Credit Card
+805,819,3591,2025-07-23 16:32:00,delivered,PayPal
+806,1058,3600,2025-08-11 16:47:00,processing,Apple Pay
+807,671,3602,2025-11-18 13:43:00,delivered,Klarna
+808,6,3609,2025-04-04 19:36:00,delivered,Credit Card
+809,398,3613,2025-05-08 22:14:00,delivered,Credit Card
+810,27,3614,2024-02-23 16:35:00,delivered,Credit Card
+811,602,3619,2024-11-13 10:19:00,delivered,Apple Pay
+812,147,3623,2025-04-27 20:19:00,delivered,Apple Pay
+813,1103,3625,2025-08-30 11:19:00,delivered,Credit Card
+814,804,3629,2025-11-16 11:50:00,delivered,Apple Pay
+815,816,3630,2024-02-18 20:46:00,delivered,Credit Card
+816,510,3633,2025-09-11 00:03:00,delivered,Klarna
+817,1106,3634,2024-01-25 22:42:00,delivered,PayPal
+818,1136,3636,2025-02-12 21:45:00,delivered,PayPal
+819,44,3637,2025-11-06 14:39:00,delivered,Klarna
+820,1039,3642,2024-02-24 14:36:00,delivered,Apple Pay
+821,678,3660,2024-02-23 13:14:00,delivered,Klarna
+822,86,3668,2024-02-20 20:27:00,cancelled,Apple Pay
+823,1053,3672,2024-04-02 04:40:00,delivered,PayPal
+824,581,3674,2024-10-16 10:48:00,delivered,Apple Pay
+825,864,3679,2025-02-19 00:39:00,delivered,Apple Pay
+826,408,3681,2025-11-28 00:41:00,delivered,Credit Card
+827,711,3683,2025-06-23 15:24:00,delivered,Klarna
+828,15,3692,2025-01-18 22:47:00,processing,Credit Card
+829,498,3693,2025-12-11 17:18:00,delivered,Apple Pay
+830,943,3700,2025-01-20 21:18:00,delivered,Credit Card
+831,515,3704,2025-12-06 01:11:00,delivered,Credit Card
+832,1014,3706,2025-11-06 03:27:00,delivered,Apple Pay
+833,673,3708,2024-10-02 22:55:00,delivered,Klarna
+834,1032,3717,2024-11-07 05:42:00,delivered,PayPal
+835,271,3719,2025-05-22 09:27:00,delivered,Klarna
+836,1169,3726,2025-11-26 16:57:00,delivered,Credit Card
+837,643,3729,2024-01-15 10:51:00,delivered,Credit Card
+838,293,3730,2025-03-02 14:39:00,refunded,Apple Pay
+839,696,3734,2024-08-21 09:23:00,delivered,Credit Card
+840,1020,3737,2024-11-03 06:19:00,delivered,PayPal
+841,132,3739,2025-06-09 17:07:00,delivered,PayPal
+842,964,3753,2025-03-17 08:24:00,delivered,Apple Pay
+843,1084,3759,2025-02-20 18:44:00,delivered,Klarna
+844,888,3766,2025-10-15 03:19:00,delivered,Apple Pay
+845,1138,3768,2024-10-02 03:14:00,shipped,Klarna
+846,1079,3769,2024-01-14 09:56:00,delivered,Credit Card
+847,287,3776,2024-12-06 16:49:00,delivered,Klarna
+848,902,3778,2025-11-11 15:41:00,delivered,Klarna
+849,782,3790,2025-01-05 11:23:00,delivered,Credit Card
+850,48,3791,2025-03-06 05:16:00,delivered,PayPal
+851,878,3795,2024-11-19 09:45:00,delivered,PayPal
+852,1012,3801,2025-09-08 02:22:00,shipped,PayPal
+853,800,3802,2024-06-20 13:21:00,delivered,Credit Card
+854,243,3811,2024-02-18 15:38:00,delivered,PayPal
+855,474,3813,2024-08-17 09:45:00,delivered,PayPal
+856,638,3823,2025-01-11 17:05:00,delivered,Credit Card
+857,210,3825,2024-06-05 08:20:00,delivered,Klarna
+858,427,3834,2024-05-01 12:03:00,processing,Credit Card
+859,214,3836,2025-06-05 12:37:00,delivered,Klarna
+860,1173,3843,2024-12-31 18:03:00,shipped,Credit Card
+861,340,3846,2024-03-19 17:03:00,delivered,Apple Pay
+862,148,3847,2025-10-23 10:49:00,delivered,Credit Card
+863,53,3850,2024-05-11 19:23:00,delivered,PayPal
+864,59,3852,2024-06-04 14:33:00,refunded,PayPal
+865,384,3854,2024-04-29 18:32:00,delivered,PayPal
+866,942,3855,2024-05-06 20:09:00,delivered,Credit Card
+867,892,3856,2024-03-20 00:10:00,delivered,PayPal
+868,718,3864,2024-03-05 15:29:00,delivered,PayPal
+869,226,3866,2025-07-16 13:18:00,delivered,PayPal
+870,782,3868,2025-09-19 20:36:00,delivered,Klarna
+871,106,3882,2024-03-02 04:45:00,delivered,Apple Pay
+872,148,3890,2025-01-16 09:22:00,delivered,Klarna
+873,1059,3903,2025-01-22 04:39:00,delivered,Klarna
+874,624,3905,2024-07-09 17:20:00,delivered,PayPal
+875,907,3906,2025-03-14 01:12:00,delivered,Klarna
+876,970,3909,2025-10-02 08:22:00,delivered,Apple Pay
+877,739,3910,2024-06-30 19:51:00,cancelled,PayPal
+878,1181,3919,2025-07-18 11:10:00,delivered,PayPal
+879,556,3923,2024-08-05 22:46:00,delivered,Apple Pay
+880,159,3927,2025-03-01 03:55:00,shipped,Klarna
+881,585,3934,2025-02-11 07:06:00,delivered,PayPal
+882,906,3935,2025-02-10 06:43:00,cancelled,Apple Pay
+883,348,3944,2024-12-24 18:31:00,delivered,Klarna
+884,561,3948,2025-06-30 03:21:00,delivered,Credit Card
+885,1011,3950,2025-09-06 07:08:00,delivered,PayPal
+886,1134,3957,2024-09-24 05:33:00,delivered,Credit Card
+887,872,3958,2024-03-03 23:42:00,delivered,Apple Pay
+888,164,3960,2024-11-27 15:28:00,delivered,Credit Card
+889,228,3969,2025-11-04 12:54:00,delivered,Klarna
+890,380,3973,2025-02-01 02:43:00,delivered,Apple Pay
+891,976,3984,2024-01-24 21:25:00,delivered,Credit Card
+892,563,3985,2024-04-23 07:04:00,shipped,Apple Pay
+893,1109,3988,2025-09-05 02:20:00,shipped,Apple Pay
+894,609,3994,2024-02-02 00:35:00,refunded,Credit Card
+895,1003,4000,2025-07-23 03:08:00,delivered,PayPal
+896,1139,4005,2025-02-23 14:24:00,delivered,Apple Pay
+897,458,4007,2024-01-24 12:45:00,delivered,Credit Card
+898,911,4010,2024-09-13 08:28:00,delivered,Apple Pay
+899,89,4018,2024-03-25 13:44:00,delivered,Klarna
+900,457,4019,2025-03-04 21:40:00,delivered,Credit Card
+901,678,4026,2024-12-16 08:33:00,delivered,Credit Card
+902,59,4028,2025-01-28 06:07:00,delivered,Klarna
+903,832,4037,2025-01-26 19:49:00,delivered,Credit Card
+904,1089,4040,2025-01-01 00:15:00,delivered,PayPal
+905,766,4042,2025-09-25 07:42:00,delivered,Credit Card
+906,445,4048,2024-05-19 23:42:00,delivered,Klarna
+907,243,4051,2025-09-21 11:11:00,delivered,Credit Card
+908,123,4057,2024-06-08 04:58:00,delivered,Apple Pay
+909,980,4058,2025-10-03 17:50:00,delivered,Credit Card
+910,407,4060,2025-12-01 15:21:00,cancelled,Credit Card
+911,1102,4065,2025-08-01 22:22:00,delivered,Apple Pay
+912,1018,4069,2025-02-26 11:18:00,delivered,Apple Pay
+913,63,4071,2025-02-01 11:29:00,delivered,Credit Card
+914,1185,4079,2024-05-12 19:37:00,delivered,Credit Card
+915,809,4093,2025-05-14 12:54:00,delivered,Credit Card
+916,424,4101,2025-01-25 02:11:00,delivered,Credit Card
+917,1155,4105,2024-08-08 12:19:00,delivered,PayPal
+918,974,4107,2024-12-19 18:05:00,delivered,Apple Pay
+919,831,4111,2025-01-29 16:27:00,delivered,Klarna
+920,1080,4118,2025-12-11 18:37:00,delivered,Klarna
+921,211,4119,2025-03-22 03:36:00,processing,PayPal
+922,869,4120,2025-06-13 14:06:00,delivered,Credit Card
+923,658,4123,2024-01-29 11:56:00,delivered,PayPal
+924,901,4125,2025-12-23 05:48:00,delivered,PayPal
+925,335,4127,2024-10-16 05:35:00,delivered,PayPal
+926,677,4129,2025-07-06 09:07:00,processing,Klarna
+927,427,4130,2024-01-05 06:51:00,processing,PayPal
+928,238,4138,2024-05-03 17:35:00,delivered,Apple Pay
+929,126,4140,2024-01-09 15:53:00,delivered,Apple Pay
+930,875,4144,2024-05-03 22:21:00,shipped,Credit Card
+931,36,4148,2025-09-21 23:10:00,delivered,Credit Card
+932,577,4149,2024-05-21 22:04:00,shipped,Apple Pay
+933,142,4155,2025-02-10 22:55:00,delivered,Credit Card
+934,424,4159,2025-01-01 16:12:00,delivered,Apple Pay
+935,426,4163,2024-04-03 16:15:00,delivered,Credit Card
+936,1104,4165,2024-12-07 09:10:00,shipped,Klarna
+937,693,4169,2024-10-13 07:28:00,delivered,Klarna
+938,821,4170,2025-10-29 07:29:00,shipped,Apple Pay
+939,406,4171,2024-08-28 12:09:00,delivered,PayPal
+940,27,4173,2024-04-01 01:51:00,processing,Apple Pay
+941,133,4177,2024-12-09 17:57:00,delivered,PayPal
+942,715,4182,2025-08-08 10:16:00,delivered,Credit Card
+943,526,4183,2025-04-13 01:47:00,delivered,Credit Card
+944,477,4188,2025-04-30 14:01:00,processing,Klarna
+945,213,4189,2025-02-19 16:01:00,delivered,Credit Card
+946,1043,4190,2025-05-22 15:35:00,delivered,PayPal
+947,1011,4212,2024-10-08 05:53:00,delivered,Credit Card
+948,780,4221,2025-07-09 15:53:00,delivered,PayPal
+949,519,4222,2025-01-16 08:24:00,delivered,Klarna
+950,780,4223,2025-11-02 14:22:00,delivered,Klarna
+951,858,4224,2024-12-28 16:41:00,delivered,Klarna
+952,1038,4225,2024-07-22 10:26:00,shipped,Credit Card
+953,724,4226,2025-11-01 18:04:00,cancelled,PayPal
+954,66,4234,2025-09-02 06:15:00,delivered,PayPal
+955,226,4240,2024-12-28 02:50:00,cancelled,Klarna
+956,490,4246,2025-11-03 12:17:00,delivered,Klarna
+957,701,4251,2024-03-23 09:51:00,delivered,PayPal
+958,624,4253,2024-12-18 11:58:00,delivered,Credit Card
+959,903,4265,2024-08-21 22:24:00,delivered,Klarna
+960,441,4266,2024-10-14 08:43:00,refunded,PayPal
+961,1199,4276,2025-05-10 15:17:00,delivered,PayPal
+962,907,4283,2024-08-11 21:43:00,delivered,Apple Pay
+963,22,4287,2024-06-30 01:14:00,delivered,PayPal
+964,648,4290,2025-05-30 13:13:00,delivered,Credit Card
+965,560,4292,2025-02-21 22:24:00,delivered,Apple Pay
+966,1110,4294,2025-06-01 03:08:00,shipped,Apple Pay
+967,1118,4297,2024-11-13 05:51:00,delivered,Apple Pay
+968,1121,4298,2024-06-22 12:18:00,refunded,Credit Card
+969,793,4300,2025-06-19 04:32:00,shipped,Credit Card
+970,996,4304,2025-03-14 16:41:00,delivered,PayPal
+971,872,4314,2024-09-03 19:30:00,delivered,Klarna
+972,287,4318,2024-08-10 21:45:00,delivered,Apple Pay
+973,56,4325,2024-09-13 12:40:00,delivered,PayPal
+974,794,4326,2025-08-30 17:46:00,delivered,Credit Card
+975,1192,4339,2025-09-21 14:55:00,delivered,Credit Card
+976,839,4341,2024-12-09 14:45:00,shipped,Apple Pay
+977,1095,4342,2025-11-09 04:59:00,delivered,PayPal
+978,722,4346,2025-04-04 07:02:00,delivered,PayPal
+979,1149,4348,2025-06-03 02:29:00,delivered,Apple Pay
+980,425,4351,2025-10-20 01:35:00,processing,Apple Pay
+981,713,4352,2024-07-12 22:34:00,shipped,PayPal
+982,682,4357,2025-05-30 08:19:00,delivered,Apple Pay
+983,254,4359,2024-06-05 17:09:00,delivered,Klarna
+984,374,4364,2025-12-24 07:34:00,shipped,Apple Pay
+985,1187,4370,2025-07-05 15:30:00,delivered,Klarna
+986,66,4371,2025-07-30 00:42:00,delivered,Klarna
+987,191,4373,2025-03-04 12:48:00,shipped,Klarna
+988,980,4375,2025-12-10 04:18:00,delivered,Klarna
+989,323,4382,2025-12-10 08:25:00,delivered,Credit Card
+990,134,4387,2024-07-16 14:57:00,delivered,Klarna
+991,358,4392,2024-09-04 15:47:00,cancelled,Credit Card
+992,868,4393,2025-09-06 06:41:00,delivered,Klarna
+993,590,4402,2024-06-28 09:27:00,delivered,Apple Pay
+994,964,4408,2025-02-18 10:43:00,refunded,Credit Card
+995,697,4410,2024-10-07 04:44:00,delivered,Apple Pay
+996,46,4414,2025-03-19 18:46:00,delivered,Credit Card
+997,804,4417,2025-05-06 12:52:00,delivered,Credit Card
+998,1181,4423,2024-08-22 16:02:00,delivered,PayPal
+999,354,4428,2025-01-20 09:34:00,processing,Apple Pay
+1000,719,4431,2024-08-14 00:51:00,delivered,Apple Pay
+1001,443,4436,2025-01-31 11:12:00,shipped,Klarna
+1002,866,4437,2024-08-08 09:28:00,delivered,PayPal
+1003,501,4439,2024-08-26 04:09:00,shipped,PayPal
+1004,847,4443,2024-05-19 13:06:00,processing,PayPal
+1005,984,4451,2025-03-07 15:48:00,delivered,Apple Pay
+1006,719,4452,2024-07-23 10:18:00,delivered,Credit Card
+1007,496,4456,2024-10-24 23:54:00,delivered,PayPal
+1008,76,4460,2024-09-23 14:08:00,delivered,Klarna
+1009,741,4462,2025-03-07 02:21:00,delivered,Credit Card
+1010,35,4471,2025-06-23 21:44:00,delivered,Credit Card
+1011,620,4479,2024-05-11 01:32:00,delivered,Apple Pay
+1012,728,4485,2025-06-10 12:18:00,delivered,PayPal
+1013,857,4486,2024-11-21 19:20:00,refunded,Apple Pay
+1014,949,4497,2024-09-04 02:47:00,delivered,Apple Pay
+1015,605,4499,2024-04-02 02:53:00,delivered,PayPal
+1016,511,4500,2024-03-26 12:14:00,processing,PayPal
+1017,1125,4504,2024-11-06 22:30:00,cancelled,PayPal
+1018,202,4507,2024-05-24 14:49:00,delivered,Klarna
+1019,1079,4511,2025-10-13 05:04:00,shipped,Credit Card
+1020,824,4514,2024-06-23 21:44:00,delivered,Klarna
+1021,373,4526,2024-09-25 01:50:00,delivered,Klarna
+1022,699,4528,2024-02-12 23:30:00,delivered,Credit Card
+1023,487,4533,2024-03-16 07:10:00,delivered,Apple Pay
+1024,397,4535,2025-07-23 12:42:00,delivered,Credit Card
+1025,250,4540,2024-09-22 16:13:00,processing,Apple Pay
+1026,1156,4543,2024-12-06 00:27:00,delivered,Credit Card
+1027,866,4551,2025-05-11 14:32:00,delivered,Credit Card
+1028,979,4555,2024-11-26 13:10:00,delivered,Klarna
+1029,909,4559,2024-11-26 05:09:00,delivered,PayPal
+1030,1010,4560,2025-03-10 09:23:00,delivered,PayPal
+1031,1033,4564,2024-07-07 02:20:00,shipped,PayPal
+1032,1037,4570,2024-02-04 09:13:00,delivered,Apple Pay
+1033,535,4574,2024-10-06 14:06:00,shipped,Apple Pay
+1034,682,4577,2024-07-30 13:00:00,delivered,Apple Pay
+1035,715,4579,2025-02-22 16:15:00,delivered,Apple Pay
+1036,446,4582,2025-07-24 08:17:00,delivered,PayPal
+1037,629,4590,2025-09-10 05:56:00,delivered,PayPal
+1038,902,4593,2025-03-31 14:41:00,delivered,PayPal
+1039,841,4597,2025-07-31 06:13:00,shipped,Credit Card
+1040,749,4604,2025-04-24 16:42:00,delivered,Credit Card
+1041,806,4606,2025-06-30 11:12:00,delivered,Klarna
+1042,742,4610,2025-05-28 03:57:00,delivered,Klarna
+1043,344,4612,2024-09-01 08:11:00,delivered,PayPal
+1044,697,4617,2024-02-12 17:35:00,delivered,Credit Card
+1045,1002,4622,2025-07-10 14:07:00,shipped,Credit Card
+1046,641,4623,2024-11-17 22:29:00,delivered,Apple Pay
+1047,730,4627,2025-12-21 17:34:00,delivered,Klarna
+1048,983,4633,2025-12-30 23:40:00,delivered,Klarna
+1049,423,4649,2025-07-19 20:48:00,shipped,Apple Pay
+1050,908,4654,2024-06-22 18:01:00,delivered,Credit Card
+1051,990,4657,2025-03-21 04:07:00,delivered,Apple Pay
+1052,408,4676,2025-01-11 18:25:00,delivered,Apple Pay
+1053,919,4678,2024-09-02 11:14:00,delivered,Klarna
+1054,1174,4686,2024-11-06 02:22:00,delivered,Klarna
+1055,475,4688,2025-10-11 20:43:00,processing,Apple Pay
+1056,827,4690,2025-04-13 15:19:00,delivered,PayPal
+1057,699,4698,2024-10-23 06:13:00,delivered,PayPal
+1058,1180,4701,2025-04-29 13:32:00,delivered,Klarna
+1059,715,4706,2025-03-02 01:49:00,delivered,Apple Pay
+1060,421,4710,2025-08-06 20:26:00,delivered,Apple Pay
+1061,457,4711,2025-05-23 15:05:00,delivered,Credit Card
+1062,489,4713,2025-01-01 04:30:00,delivered,Credit Card
+1063,57,4718,2025-01-21 18:18:00,delivered,PayPal
+1064,186,4721,2024-05-19 16:52:00,delivered,PayPal
+1065,503,4724,2024-04-19 04:07:00,delivered,Klarna
+1066,57,4729,2025-11-26 05:55:00,delivered,Credit Card
+1067,71,4731,2024-04-05 20:00:00,delivered,Klarna
+1068,1064,4734,2025-05-23 07:08:00,delivered,Apple Pay
+1069,232,4736,2025-04-30 22:20:00,shipped,Apple Pay
+1070,655,4744,2025-10-28 00:05:00,delivered,Credit Card
+1071,831,4745,2025-11-28 22:40:00,delivered,Apple Pay
+1072,105,4746,2024-08-23 23:59:00,shipped,Apple Pay
+1073,414,4748,2024-01-14 19:41:00,shipped,Klarna
+1074,22,4750,2025-03-12 02:41:00,shipped,Klarna
+1075,913,4751,2025-08-31 04:23:00,delivered,Klarna
+1076,549,4752,2025-11-10 18:18:00,refunded,Apple Pay
+1077,57,4755,2025-09-24 05:51:00,refunded,Credit Card
+1078,245,4756,2025-07-29 04:51:00,shipped,Apple Pay
+1079,1200,4759,2024-12-14 17:27:00,delivered,Credit Card
+1080,488,4764,2025-08-19 14:31:00,delivered,Apple Pay
+1081,624,4769,2025-09-29 15:55:00,delivered,Apple Pay
+1082,321,4772,2025-09-20 18:50:00,delivered,PayPal
+1083,1094,4773,2025-10-24 02:03:00,delivered,Klarna
+1084,468,4776,2025-05-04 13:43:00,delivered,Apple Pay
+1085,919,4785,2024-11-09 05:34:00,delivered,Apple Pay
+1086,662,4786,2025-09-23 14:35:00,delivered,PayPal
+1087,953,4789,2024-08-29 12:56:00,delivered,Klarna
+1088,435,4798,2025-11-18 19:52:00,delivered,Credit Card
+1089,940,4805,2024-06-10 02:29:00,delivered,PayPal
+1090,665,4808,2025-07-01 15:54:00,processing,Klarna
+1091,613,4810,2024-12-15 13:34:00,processing,Credit Card
+1092,841,4819,2024-05-17 02:47:00,delivered,Klarna
+1093,2,4821,2025-04-14 13:17:00,shipped,Credit Card
+1094,50,4825,2025-06-01 03:01:00,delivered,Apple Pay
+1095,182,4831,2025-06-24 21:57:00,processing,PayPal
+1096,94,4832,2024-12-24 20:13:00,shipped,Credit Card
+1097,861,4837,2024-10-16 01:42:00,delivered,Klarna
+1098,523,4840,2024-12-20 10:29:00,refunded,Klarna
+1099,141,4843,2025-07-28 10:56:00,delivered,Credit Card
+1100,962,4849,2025-12-21 15:52:00,delivered,Klarna
+1101,415,4858,2024-10-15 08:57:00,delivered,PayPal
+1102,90,4868,2024-09-25 05:10:00,delivered,Credit Card
+1103,1039,4869,2024-01-13 10:58:00,delivered,Apple Pay
+1104,1141,4872,2025-01-25 06:58:00,delivered,Klarna
+1105,433,4884,2024-10-23 03:28:00,delivered,Klarna
+1106,940,4891,2025-06-23 07:23:00,processing,Apple Pay
+1107,725,4892,2025-02-03 08:54:00,delivered,Klarna
+1108,146,4899,2024-01-05 12:32:00,cancelled,PayPal
+1109,1196,4906,2025-06-15 19:32:00,delivered,Klarna
+1110,152,4911,2025-03-28 04:00:00,delivered,Klarna
+1111,702,4916,2025-01-18 05:59:00,delivered,PayPal
+1112,55,4917,2024-08-04 23:33:00,delivered,PayPal
+1113,788,4919,2025-10-03 12:34:00,delivered,Apple Pay
+1114,317,4922,2024-10-06 17:02:00,delivered,Credit Card
+1115,499,4924,2025-09-28 05:20:00,delivered,PayPal
+1116,1134,4925,2025-04-09 21:29:00,processing,Klarna
+1117,495,4926,2024-10-07 19:06:00,delivered,Credit Card
+1118,487,4935,2024-09-13 21:55:00,delivered,PayPal
+1119,110,4939,2024-01-08 01:47:00,delivered,PayPal
+1120,529,4942,2024-09-16 00:16:00,delivered,PayPal
+1121,769,4945,2025-08-09 20:23:00,delivered,Apple Pay
+1122,249,4952,2025-05-07 13:23:00,delivered,PayPal
+1123,813,4971,2025-02-08 23:12:00,shipped,Apple Pay
+1124,401,4975,2025-09-08 11:35:00,delivered,Credit Card
+1125,304,4979,2024-12-29 13:04:00,delivered,Apple Pay
+1126,1048,4984,2025-04-22 08:48:00,delivered,PayPal
+1127,227,4985,2024-02-10 16:28:00,delivered,Apple Pay
+1128,724,4987,2024-10-24 17:47:00,shipped,PayPal
+1129,1102,4994,2024-09-19 22:52:00,shipped,Credit Card
+1130,926,4996,2024-05-17 05:31:00,shipped,Credit Card
+1131,423,5003,2024-01-02 09:07:00,shipped,Apple Pay
+1132,1004,5007,2025-02-20 09:27:00,delivered,Klarna
+1133,1132,5013,2024-02-19 11:41:00,delivered,Klarna
+1134,746,5017,2024-02-17 03:33:00,delivered,Apple Pay
+1135,326,5018,2024-11-28 11:21:00,refunded,Klarna
+1136,1093,5022,2025-06-03 01:25:00,delivered,Apple Pay
+1137,269,5024,2024-07-01 21:25:00,delivered,PayPal
+1138,224,5033,2024-12-22 22:55:00,delivered,Klarna
+1139,452,5041,2024-08-04 18:11:00,delivered,Credit Card
+1140,583,5046,2025-09-22 19:12:00,delivered,Credit Card
+1141,727,5051,2025-08-04 04:15:00,delivered,Apple Pay
+1142,531,5052,2024-09-12 10:50:00,delivered,Apple Pay
+1143,1041,5062,2025-07-01 07:05:00,delivered,PayPal
+1144,388,5064,2025-02-22 19:22:00,delivered,Credit Card
+1145,328,5075,2024-04-20 18:18:00,delivered,Klarna
+1146,354,5091,2024-02-09 01:46:00,delivered,Credit Card
+1147,342,5101,2025-07-14 05:02:00,delivered,Klarna
+1148,363,5108,2025-01-05 14:36:00,delivered,Apple Pay
+1149,905,5110,2024-01-04 23:28:00,delivered,PayPal
+1150,981,5111,2025-04-24 14:51:00,delivered,PayPal
+1151,314,5113,2025-07-12 09:58:00,delivered,PayPal
+1152,280,5114,2025-06-08 05:28:00,shipped,PayPal
+1153,754,5119,2025-10-13 02:48:00,processing,Klarna
+1154,253,5120,2024-06-27 08:15:00,delivered,Klarna
+1155,765,5121,2025-11-19 22:40:00,delivered,Klarna
+1156,37,5122,2024-03-27 19:41:00,cancelled,Credit Card
+1157,536,5123,2025-07-23 01:07:00,delivered,Credit Card
+1158,820,5125,2025-05-12 03:58:00,delivered,Klarna
+1159,335,5133,2025-12-03 20:59:00,delivered,Credit Card
+1160,239,5153,2024-04-02 22:29:00,delivered,Credit Card
+1161,1135,5155,2025-11-16 00:25:00,shipped,PayPal
+1162,1120,5161,2024-06-16 19:28:00,delivered,PayPal
+1163,916,5164,2024-11-08 13:00:00,delivered,Apple Pay
+1164,296,5168,2025-09-28 05:57:00,delivered,Klarna
+1165,1191,5173,2025-12-09 06:39:00,delivered,Credit Card
+1166,132,5175,2025-12-16 19:39:00,delivered,Apple Pay
+1167,1082,5177,2024-10-20 10:48:00,delivered,Klarna
+1168,614,5183,2024-09-04 07:30:00,delivered,Apple Pay
+1169,361,5184,2025-10-29 00:03:00,delivered,Klarna
+1170,722,5186,2025-03-04 07:59:00,delivered,Apple Pay
+1171,725,5191,2025-03-19 12:07:00,delivered,Credit Card
+1172,694,5193,2024-05-22 02:59:00,cancelled,PayPal
+1173,636,5196,2024-06-28 18:46:00,shipped,Klarna
+1174,755,5208,2025-05-06 08:45:00,delivered,Credit Card
+1175,260,5212,2024-06-23 17:36:00,delivered,Credit Card
+1176,1055,5220,2025-11-18 09:07:00,delivered,PayPal
+1177,334,5222,2024-10-17 19:08:00,delivered,Credit Card
+1178,897,5223,2024-01-30 00:51:00,shipped,Credit Card
+1179,97,5227,2024-08-18 07:59:00,delivered,Credit Card
+1180,922,5233,2025-05-17 05:36:00,delivered,Klarna
+1181,616,5239,2025-06-10 12:33:00,delivered,Klarna
+1182,127,5242,2025-04-09 23:11:00,delivered,Apple Pay
+1183,615,5248,2024-02-28 08:04:00,delivered,Credit Card
+1184,339,5262,2025-09-26 03:48:00,delivered,Apple Pay
+1185,172,5263,2024-08-17 01:37:00,processing,Apple Pay
+1186,221,5267,2025-11-23 19:54:00,delivered,PayPal
+1187,142,5271,2025-05-10 02:22:00,cancelled,Credit Card
+1188,1063,5300,2024-11-14 14:51:00,shipped,Credit Card
+1189,639,5306,2025-12-29 07:15:00,processing,Klarna
+1190,506,5311,2025-01-23 18:13:00,delivered,Credit Card
+1191,475,5312,2025-05-26 14:56:00,delivered,Klarna
+1192,848,5316,2025-10-20 05:14:00,delivered,PayPal
+1193,452,5317,2025-06-19 14:11:00,delivered,Apple Pay
+1194,40,5324,2024-09-03 10:16:00,delivered,Apple Pay
+1195,861,5326,2024-06-25 16:30:00,delivered,Credit Card
+1196,583,5333,2025-12-14 11:44:00,delivered,Klarna
+1197,241,5334,2025-02-23 23:25:00,delivered,Apple Pay
+1198,866,5335,2024-10-13 00:59:00,delivered,Apple Pay
+1199,212,5337,2024-05-08 22:32:00,delivered,Klarna
+1200,1110,5342,2024-07-25 20:27:00,delivered,Klarna
+1201,197,5346,2024-03-25 11:41:00,delivered,Credit Card
+1202,989,5355,2024-10-26 17:57:00,delivered,PayPal
+1203,939,5356,2024-01-05 02:29:00,delivered,Apple Pay
+1204,838,5360,2025-11-12 13:30:00,shipped,Klarna
+1205,387,5364,2025-12-01 00:30:00,delivered,Klarna
+1206,317,5369,2025-11-19 23:12:00,delivered,Apple Pay
+1207,1108,5370,2025-03-26 15:14:00,cancelled,Apple Pay
+1208,306,5376,2024-03-03 06:24:00,delivered,PayPal
+1209,495,5379,2024-01-11 20:44:00,delivered,Apple Pay
+1210,410,5383,2025-05-08 21:27:00,delivered,Klarna
+1211,790,5397,2025-07-07 01:50:00,delivered,Credit Card
+1212,296,5399,2024-04-08 12:50:00,delivered,Apple Pay
+1213,878,5402,2025-06-18 17:52:00,delivered,Credit Card
+1214,488,5406,2024-06-17 04:16:00,delivered,PayPal
+1215,62,5408,2024-05-10 10:21:00,delivered,PayPal
+1216,938,5410,2024-08-16 10:46:00,shipped,Apple Pay
+1217,850,5416,2024-08-21 20:42:00,delivered,Apple Pay
+1218,592,5417,2024-01-08 07:11:00,delivered,PayPal
+1219,344,5422,2024-12-26 00:38:00,delivered,Credit Card
+1220,47,5427,2025-03-28 08:17:00,delivered,Apple Pay
+1221,624,5428,2025-04-03 18:07:00,delivered,Credit Card
+1222,1006,5433,2024-09-09 23:16:00,delivered,Credit Card
+1223,727,5440,2024-02-14 20:23:00,delivered,Credit Card
+1224,799,5443,2024-10-14 13:28:00,delivered,Apple Pay
+1225,544,5444,2024-08-15 09:57:00,delivered,Apple Pay
+1226,210,5446,2025-12-03 11:46:00,delivered,Apple Pay
+1227,926,5447,2024-03-06 01:39:00,delivered,Klarna
+1228,614,5449,2025-08-24 02:24:00,delivered,Apple Pay
+1229,1063,5459,2024-01-12 04:12:00,delivered,PayPal
+1230,603,5460,2024-12-28 14:55:00,delivered,Credit Card
+1231,186,5462,2025-09-04 10:05:00,delivered,Apple Pay
+1232,866,5469,2024-03-26 05:54:00,shipped,Credit Card
+1233,87,5471,2025-07-30 08:57:00,delivered,Credit Card
+1234,652,5477,2025-05-17 22:30:00,delivered,Apple Pay
+1235,454,5480,2024-07-19 02:26:00,delivered,Klarna
+1236,309,5482,2024-08-14 05:02:00,delivered,Klarna
+1237,936,5494,2024-09-25 11:54:00,delivered,Credit Card
+1238,595,5497,2025-09-27 12:33:00,processing,Credit Card
+1239,708,5500,2024-07-18 02:25:00,delivered,PayPal
+1240,962,5502,2024-10-27 22:21:00,delivered,Klarna
+1241,1193,5503,2024-01-15 05:09:00,delivered,Klarna
+1242,254,5518,2024-01-07 20:28:00,delivered,Credit Card
+1243,445,5529,2025-11-26 11:28:00,cancelled,PayPal
+1244,587,5545,2024-12-30 05:49:00,delivered,Apple Pay
+1245,251,5548,2025-11-30 12:40:00,processing,Credit Card
+1246,958,5550,2024-01-30 02:19:00,delivered,Credit Card
+1247,620,5551,2024-08-19 09:50:00,delivered,Apple Pay
+1248,1049,5554,2025-02-17 02:29:00,delivered,Klarna
+1249,436,5566,2025-05-30 15:02:00,delivered,Klarna
+1250,442,5568,2025-09-05 07:41:00,delivered,Klarna
+1251,76,5570,2025-02-15 12:44:00,delivered,Klarna
+1252,542,5572,2024-07-29 10:50:00,delivered,Klarna
+1253,151,5580,2025-09-29 07:48:00,delivered,PayPal
+1254,1009,5583,2025-05-02 16:05:00,delivered,PayPal
+1255,1138,5586,2024-01-25 18:17:00,delivered,Klarna
+1256,808,5598,2024-05-01 03:16:00,processing,Credit Card
+1257,1002,5603,2025-04-23 00:24:00,delivered,Klarna
+1258,848,5605,2024-01-05 19:06:00,delivered,Klarna
+1259,711,5608,2025-05-27 12:51:00,delivered,Klarna
+1260,532,5614,2025-08-20 21:35:00,delivered,Credit Card
+1261,248,5623,2024-09-10 14:16:00,delivered,PayPal
+1262,1075,5624,2024-02-14 00:17:00,delivered,Klarna
+1263,1002,5635,2025-03-22 01:51:00,delivered,PayPal
+1264,946,5637,2025-05-02 18:59:00,delivered,Apple Pay
+1265,484,5638,2024-01-23 13:26:00,delivered,Klarna
+1266,705,5641,2025-11-15 21:30:00,delivered,PayPal
+1267,958,5642,2024-01-31 00:54:00,delivered,Credit Card
+1268,818,5645,2024-04-07 07:07:00,delivered,Credit Card
+1269,610,5647,2025-11-19 05:08:00,processing,Apple Pay
+1270,799,5658,2024-09-19 09:00:00,delivered,Credit Card
+1271,69,5662,2025-04-17 22:23:00,cancelled,PayPal
+1272,449,5666,2024-01-22 19:56:00,delivered,Credit Card
+1273,1078,5679,2024-04-17 13:17:00,delivered,Klarna
+1274,563,5681,2024-05-14 18:26:00,cancelled,Credit Card
+1275,85,5689,2024-08-31 10:08:00,delivered,Credit Card
+1276,1010,5694,2024-10-05 13:00:00,delivered,PayPal
+1277,212,5706,2025-05-23 22:06:00,delivered,Klarna
+1278,991,5710,2025-12-17 13:33:00,delivered,Apple Pay
+1279,1030,5712,2025-03-03 23:00:00,delivered,Credit Card
+1280,325,5714,2024-04-05 21:33:00,delivered,Credit Card
+1281,161,5719,2024-04-05 04:08:00,delivered,Apple Pay
+1282,129,5724,2025-07-27 18:50:00,delivered,Klarna
+1283,922,5725,2025-06-16 04:57:00,delivered,Klarna
+1284,985,5729,2024-10-11 05:01:00,delivered,Credit Card
+1285,620,5733,2024-10-06 19:40:00,delivered,Klarna
+1286,108,5743,2024-08-19 14:33:00,delivered,Apple Pay
+1287,848,5745,2025-05-18 10:49:00,delivered,Credit Card
+1288,762,5749,2025-04-16 17:41:00,cancelled,Credit Card
+1289,756,5756,2024-05-20 01:36:00,shipped,PayPal
+1290,190,5757,2025-08-08 17:12:00,delivered,PayPal
+1291,385,5760,2024-07-09 06:24:00,delivered,Credit Card
+1292,975,5761,2025-03-09 14:07:00,shipped,Apple Pay
+1293,941,5766,2025-11-01 10:24:00,delivered,Klarna
+1294,992,5770,2025-05-06 00:03:00,delivered,PayPal
+1295,287,5772,2024-04-21 12:44:00,delivered,Credit Card
+1296,285,5779,2024-02-25 22:28:00,delivered,PayPal
+1297,118,5780,2024-05-27 15:14:00,shipped,Klarna
+1298,730,5781,2025-12-02 14:06:00,delivered,Apple Pay
+1299,415,5784,2024-07-03 08:21:00,delivered,Klarna
+1300,648,5793,2024-04-10 02:59:00,delivered,Credit Card
+1301,748,5794,2024-09-10 08:18:00,delivered,Klarna
+1302,485,5804,2025-12-06 18:39:00,shipped,PayPal
+1303,172,5806,2025-01-22 19:50:00,delivered,Klarna
+1304,1024,5808,2024-01-29 17:57:00,delivered,Klarna
+1305,615,5809,2024-02-14 12:25:00,processing,PayPal
+1306,374,5814,2025-04-05 04:49:00,shipped,Apple Pay
+1307,54,5815,2024-05-11 21:31:00,delivered,Credit Card
+1308,241,5817,2024-01-28 20:10:00,delivered,Klarna
+1309,8,5819,2025-07-23 02:51:00,delivered,PayPal
+1310,50,5821,2024-12-18 22:32:00,delivered,PayPal
+1311,957,5831,2024-09-29 23:39:00,delivered,Credit Card
+1312,1018,5833,2024-09-25 16:41:00,delivered,Klarna
+1313,806,5842,2025-06-27 04:51:00,delivered,PayPal
+1314,941,5856,2024-06-10 03:03:00,shipped,Klarna
+1315,1181,5859,2024-04-12 13:42:00,delivered,PayPal
+1316,348,5874,2024-05-27 22:25:00,delivered,Credit Card
+1317,171,5875,2025-03-31 07:48:00,delivered,Credit Card
+1318,1184,5879,2025-01-01 03:53:00,processing,Credit Card
+1319,970,5888,2025-07-15 06:46:00,processing,Klarna
+1320,15,5892,2024-03-27 08:11:00,delivered,Klarna
+1321,312,5896,2024-02-22 21:09:00,delivered,PayPal
+1322,301,5899,2025-04-19 07:07:00,cancelled,Klarna
+1323,853,5901,2024-11-15 09:47:00,delivered,PayPal
+1324,516,5907,2025-02-08 05:36:00,shipped,PayPal
+1325,498,5908,2024-06-10 00:09:00,refunded,PayPal
+1326,810,5913,2025-04-26 09:57:00,delivered,Apple Pay
+1327,1023,5914,2025-05-13 04:41:00,delivered,Klarna
+1328,995,5920,2025-03-20 23:50:00,delivered,Klarna
+1329,1130,5922,2024-06-22 16:58:00,delivered,Klarna
+1330,82,5925,2024-10-07 07:00:00,delivered,Credit Card
+1331,1186,5927,2024-08-28 03:15:00,delivered,Credit Card
+1332,225,5939,2025-12-21 03:10:00,processing,Credit Card
+1333,702,5940,2024-04-19 21:53:00,shipped,Apple Pay
+1334,407,5945,2025-11-25 05:45:00,delivered,Klarna
+1335,287,5946,2025-06-12 03:33:00,delivered,PayPal
+1336,1078,5947,2025-09-29 21:09:00,shipped,Klarna
+1337,1191,5950,2025-03-09 09:09:00,delivered,Klarna
+1338,92,5957,2024-05-12 02:36:00,delivered,Credit Card
+1339,214,5964,2024-02-14 13:46:00,refunded,PayPal
+1340,933,5967,2025-08-07 09:40:00,delivered,Klarna
+1341,301,5968,2025-12-02 22:25:00,cancelled,Klarna
+1342,774,5970,2024-03-19 23:44:00,delivered,PayPal
+1343,508,5981,2025-10-03 22:09:00,delivered,Apple Pay
+1344,217,5994,2024-02-02 23:13:00,delivered,Credit Card
+1345,467,6008,2025-06-09 05:02:00,delivered,Apple Pay
+1346,1025,6009,2025-08-27 19:07:00,processing,Apple Pay
+1347,781,6017,2025-11-30 15:36:00,delivered,Apple Pay
+1348,264,6023,2024-06-29 02:51:00,delivered,Apple Pay
+1349,869,6024,2025-03-24 21:18:00,delivered,Credit Card
+1350,410,6025,2025-07-27 10:03:00,delivered,Credit Card
+1351,181,6036,2025-08-22 23:25:00,delivered,Credit Card
+1352,518,6049,2025-04-24 01:12:00,delivered,Klarna
+1353,279,6050,2025-01-04 22:46:00,processing,Apple Pay
+1354,270,6052,2025-01-15 03:10:00,delivered,Apple Pay
+1355,628,6057,2025-09-11 23:50:00,processing,PayPal
+1356,295,6060,2025-03-26 00:24:00,delivered,PayPal
+1357,298,6061,2025-11-30 09:01:00,delivered,Apple Pay
+1358,204,6065,2024-03-23 06:57:00,delivered,Klarna
+1359,397,6072,2024-05-16 23:04:00,delivered,Credit Card
+1360,857,6073,2025-08-15 06:22:00,delivered,PayPal
+1361,339,6075,2024-03-10 08:17:00,delivered,PayPal
+1362,957,6081,2025-04-05 07:58:00,delivered,Klarna
+1363,395,6082,2024-10-08 02:52:00,delivered,Credit Card
+1364,55,6084,2025-06-22 05:13:00,delivered,Klarna
+1365,121,6085,2025-04-28 04:27:00,delivered,Apple Pay
+1366,979,6086,2024-03-28 06:52:00,processing,Klarna
+1367,572,6087,2024-12-21 05:43:00,delivered,Credit Card
+1368,1077,6092,2025-07-05 02:18:00,delivered,Apple Pay
+1369,580,6093,2024-03-09 14:32:00,shipped,Credit Card
+1370,89,6098,2024-10-30 21:05:00,delivered,Klarna
+1371,256,6101,2024-10-21 23:37:00,delivered,Apple Pay
+1372,463,6102,2025-10-28 17:31:00,delivered,PayPal
+1373,413,6105,2025-08-10 09:17:00,delivered,Klarna
+1374,774,6106,2025-04-04 08:15:00,delivered,Klarna
+1375,738,6108,2025-06-29 11:56:00,delivered,Credit Card
+1376,1069,6114,2024-05-30 09:07:00,delivered,Credit Card
+1377,715,6122,2025-08-24 03:49:00,delivered,Klarna
+1378,372,6123,2024-12-14 13:47:00,processing,Klarna
+1379,163,6134,2025-01-01 16:17:00,delivered,PayPal
+1380,250,6136,2025-06-20 05:47:00,delivered,Klarna
+1381,1172,6140,2024-06-25 03:04:00,shipped,Apple Pay
+1382,952,6146,2025-10-27 23:14:00,delivered,Apple Pay
+1383,203,6148,2025-02-15 22:03:00,cancelled,Klarna
+1384,763,6150,2025-05-01 00:31:00,delivered,Credit Card
+1385,701,6152,2025-10-18 05:03:00,delivered,Apple Pay
+1386,417,6171,2025-07-09 23:00:00,delivered,PayPal
+1387,931,6182,2024-06-11 05:19:00,delivered,Credit Card
+1388,690,6186,2025-03-11 14:27:00,shipped,Credit Card
+1389,567,6189,2024-01-15 07:57:00,delivered,Credit Card
+1390,290,6191,2024-10-16 17:12:00,delivered,Credit Card
+1391,261,6199,2025-03-30 12:36:00,delivered,Klarna
+1392,635,6200,2025-07-24 03:56:00,delivered,Credit Card
+1393,1106,6206,2025-09-19 22:23:00,cancelled,PayPal
+1394,1158,6208,2024-03-12 04:47:00,delivered,PayPal
+1395,364,6213,2024-02-04 22:40:00,delivered,Credit Card
+1396,1024,6232,2025-02-09 19:36:00,delivered,Credit Card
+1397,86,6234,2025-10-17 08:46:00,delivered,Klarna
+1398,525,6236,2025-10-14 05:14:00,delivered,Klarna
+1399,755,6238,2024-07-21 14:58:00,processing,Apple Pay
+1400,757,6244,2024-02-03 02:53:00,delivered,Credit Card
+1401,875,6254,2024-06-18 19:18:00,delivered,Klarna
+1402,918,6256,2024-06-11 16:44:00,delivered,Klarna
+1403,113,6258,2025-11-29 08:51:00,delivered,PayPal
+1404,494,6259,2024-09-16 21:15:00,shipped,PayPal
+1405,853,6260,2025-02-11 03:08:00,processing,Klarna
+1406,738,6266,2024-03-26 17:26:00,delivered,Credit Card
+1407,57,6273,2024-03-19 13:14:00,processing,Credit Card
+1408,1117,6290,2024-07-25 10:23:00,delivered,PayPal
+1409,88,6295,2024-06-16 02:42:00,delivered,Credit Card
+1410,1156,6296,2024-12-21 00:48:00,delivered,Apple Pay
+1411,960,6299,2025-07-03 14:53:00,refunded,Apple Pay
+1412,368,6300,2024-11-23 04:20:00,cancelled,Apple Pay
+1413,351,6302,2024-02-11 20:52:00,delivered,PayPal
+1414,693,6303,2024-08-01 21:12:00,shipped,Klarna
+1415,1045,6311,2024-08-25 11:34:00,delivered,PayPal
+1416,242,6314,2025-12-07 18:41:00,delivered,PayPal
+1417,610,6323,2025-07-10 21:33:00,delivered,Apple Pay
+1418,562,6325,2024-12-09 22:30:00,delivered,PayPal
+1419,717,6331,2024-08-23 10:38:00,delivered,Credit Card
+1420,943,6332,2025-11-03 05:09:00,delivered,PayPal
+1421,122,6333,2025-09-24 12:16:00,delivered,Credit Card
+1422,739,6335,2025-12-26 17:52:00,delivered,Apple Pay
+1423,402,6348,2024-09-18 22:44:00,processing,Credit Card
+1424,601,6354,2025-08-04 11:10:00,delivered,Credit Card
+1425,1006,6358,2025-10-19 19:43:00,delivered,PayPal
+1426,798,6371,2024-04-27 00:22:00,delivered,Klarna
+1427,847,6372,2024-09-05 23:51:00,delivered,Credit Card
+1428,1048,6379,2024-08-20 20:20:00,processing,Apple Pay
+1429,586,6384,2024-03-27 10:13:00,processing,Apple Pay
+1430,471,6394,2025-08-06 01:27:00,delivered,Klarna
+1431,732,6397,2024-11-10 22:58:00,delivered,Klarna
+1432,637,6400,2025-11-02 11:28:00,shipped,Klarna
+1433,480,6402,2024-11-25 13:37:00,delivered,PayPal
+1434,567,6403,2025-10-18 07:47:00,delivered,Klarna
+1435,317,6407,2024-12-04 03:15:00,refunded,Apple Pay
+1436,1198,6413,2025-07-31 19:58:00,processing,Apple Pay
+1437,1059,6414,2024-12-13 09:20:00,delivered,PayPal
+1438,890,6420,2024-06-20 01:28:00,processing,Klarna
+1439,853,6432,2024-12-16 15:33:00,delivered,Apple Pay
+1440,59,6440,2025-04-20 00:10:00,delivered,Apple Pay
+1441,861,6444,2024-10-19 17:35:00,delivered,Klarna
+1442,511,6446,2024-02-25 06:31:00,delivered,PayPal
+1443,296,6454,2024-08-31 18:30:00,delivered,PayPal
+1444,20,6457,2024-03-11 16:38:00,delivered,PayPal
+1445,704,6460,2024-02-16 00:35:00,shipped,Apple Pay
+1446,413,6467,2024-05-08 19:05:00,delivered,Klarna
+1447,643,6474,2024-05-02 22:52:00,delivered,PayPal
+1448,714,6490,2025-03-03 16:05:00,delivered,PayPal
+1449,310,6497,2024-01-14 09:05:00,processing,Klarna
+1450,880,6498,2025-11-19 23:17:00,delivered,Klarna
